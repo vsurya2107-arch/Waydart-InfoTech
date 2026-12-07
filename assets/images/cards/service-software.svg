@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" role="img" aria-label="Software Development and Quality Engineering">
+  <rect width="400" height="180" fill="#F8FAFC"/>
+  <!-- Application Window Layer -->
+  <rect x="36" y="24" width="240" height="132" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="36" y="24" width="240" height="24" rx="8" fill="#0C1735"/>
+  <circle cx="52" cy="36" r="3.5" fill="#F97316"/><circle cx="64" cy="36" r="3.5" fill="#60A5FA"/><circle cx="76" cy="36" r="3.5" fill="#94A3B8"/>
+  <!-- Code Architecture Lines -->
+  <rect x="54" y="64" width="76" height="8" rx="3" fill="#2563EB"/>
+  <rect x="54" y="82" width="140" height="7" rx="3" fill="#CBD5E1"/>
+  <rect x="70" y="98" width="110" height="7" rx="3" fill="#E2E8F0"/>
+  <rect x="54" y="114" width="90" height="7" rx="3" fill="#CBD5E1"/>
+  <rect x="54" y="130" width="120" height="7" rx="3" fill="#E2E8F0"/>
+  <!-- QA Verification Shield Card -->
+  <rect x="238" y="54" width="126" height="88" rx="8" fill="#0C1735"/>
+  <circle cx="301" cy="88" r="18" fill="rgba(37,99,235,0.25)" stroke="#2563EB" stroke-width="2"/>
+  <path d="M293 88 L299 94 L311 81" fill="none" stroke="#F97316" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="266" y="120" width="70" height="6" rx="3" fill="rgba(255,255,255,0.28)"/>
+</svg>

@@ -1,23 +1,208 @@
-/* Waydart Infotech Solutions — Interactive Enterprise Scripts */
+/* Waydart Infotech Solutions — Shared PwC-Style Header + Multi-Tab Mega-Drawer & Interactions */
 document.addEventListener('DOMContentLoaded', () => {
-  // Sticky header elevation
-  const header = document.querySelector('.site-header');
-  if (header) {
-    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 12);
+  // Determine relative path prefix ("" for root pages, "../" for /services/* or /products/*)
+  const mainScript = document.querySelector('script[src*="assets/js/main.js"]');
+  const scriptSrc = mainScript ? mainScript.getAttribute('src') : 'assets/js/main.js';
+  const base = scriptSrc.startsWith('../') ? '../' : '';
+
+  const path = window.location.pathname.toLowerCase();
+  const isHome = path.endsWith('/index.html') || path.endsWith('/') || !path.includes('.html');
+  const isServices = path.includes('/services/') || path.includes('what-we-do.html') || path.includes('products');
+  const isWho = path.includes('who-we-are.html') || path.includes('industries.html') || path.includes('careers.html');
+  const isAbout = path.includes('about-waydart.html');
+  const isResources = path.includes('resources.html');
+  const isContact = path.includes('contact-us.html');
+
+  // Inject consistent PwC-style Multi-Tab Header & Mega-Drawer on every page
+  const headerEl = document.querySelector('.site-header');
+  if (headerEl) {
+    const extIcon = `<svg class="nav-ext-icon" viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M9.5 2.5H13.5V6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 9L13.5 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 9.5V12.5C13.5 13.0523 13.0523 13.5 12.5 13.5H3.5C2.94772 13.5 2.5 13.0523 2.5 12.5V3.5C2.5 2.94772 2.94772 2.5 3.5 2.5H6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    headerEl.innerHTML = `
+    <div class="container header-inner">
+      <a href="${base}index.html" class="brand-logo" aria-label="Waydart Infotech Solutions Home">
+        <img src="${base}assets/images/logo-light.svg" alt="Waydart - Connecting Intelligence">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <div class="nav-item">
+          <a href="${base}index.html" class="nav-link${isHome ? ' active' : ''}">Home</a>
+        </div>
+        <div class="nav-item">
+          <button type="button" data-mega-panel="panel-what-we-do" class="nav-link${isServices ? ' active' : ''}" aria-expanded="false" aria-controls="what-we-do-drawer">
+            What We Do <span class="nav-chevron">&#9662;</span>
+          </button>
+        </div>
+        <div class="nav-item">
+          <button type="button" data-mega-panel="panel-who-we-are" class="nav-link${isWho ? ' active' : ''}" aria-expanded="false" aria-controls="what-we-do-drawer">
+            Who We Are <span class="nav-chevron">&#9662;</span>
+          </button>
+        </div>
+        <div class="nav-item">
+          <button type="button" data-mega-panel="panel-about" class="nav-link${isAbout ? ' active' : ''}" aria-expanded="false" aria-controls="what-we-do-drawer">
+            About Waydart <span class="nav-chevron">&#9662;</span>
+          </button>
+        </div>
+        <div class="nav-item">
+          <button type="button" data-mega-panel="panel-resources" class="nav-link${isResources ? ' active' : ''}" aria-expanded="false" aria-controls="what-we-do-drawer">
+            Resources <span class="nav-chevron">&#9662;</span>
+          </button>
+        </div>
+        <div class="nav-item">
+          <a href="${base}contact-us.html" class="nav-link${isContact ? ' active' : ''}">Contact Us ${extIcon}</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="${base}contact-us.html" class="btn btn-blue btn-sm">Discuss Your Project</a>
+        <button class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+
+    <div id="what-we-do-drawer" class="mega-drawer" role="region" aria-label="Waydart Navigation Menu">
+      <div id="panel-what-we-do" class="pwc-mega-panel active">
+        <div class="container">
+          <div class="mega-section-head">
+            <span class="mega-section-title">Services &amp; Business Verticals</span>
+            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+          </div>
+          <div class="pwc-links-grid">
+            <a href="${base}services/ai-engineering.html" class="pwc-menu-link">AI Engineering &amp; Digital Transformation ${extIcon}</a>
+            <a href="${base}services/software-development-quality-engineering.html" class="pwc-menu-link">Software Development &amp; Quality Engineering ${extIcon}</a>
+            <a href="${base}services/sap-enterprise-applications.html" class="pwc-menu-link">SAP Solutions &amp; Enterprise Applications ${extIcon}</a>
+            <a href="${base}services/gcc-managed-services.html" class="pwc-menu-link">GCC &amp; Managed Services (Waydart GCC) ${extIcon}</a>
+            <a href="${base}services/digital-presence-growth-management.html" class="pwc-menu-link">Digital Presence &amp; Growth Management ${extIcon}</a>
+            <a href="${base}what-we-do.html" class="pwc-menu-link">View All Business Verticals ${extIcon}</a>
+          </div>
+
+          <div class="mega-section-head mega-section-head--sub">
+            <span class="mega-section-title">Products</span>
+          </div>
+          <div class="pwc-links-grid">
+            <a href="${base}products/product-1.html" class="pwc-menu-link">Product 1 (Upcoming Release) ${extIcon}</a>
+            <a href="${base}products/product-2.html" class="pwc-menu-link">Product 2 (Upcoming Release) ${extIcon}</a>
+            <a href="${base}products.html" class="pwc-menu-link">Explore Digital Products ${extIcon}</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-who-we-are" class="pwc-mega-panel">
+        <div class="container">
+          <div class="mega-section-head">
+            <span class="mega-section-title">Who We Are</span>
+            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+          </div>
+          <div class="pwc-links-grid">
+            <a href="${base}who-we-are.html" class="pwc-menu-link">Company Profile &amp; Identity ${extIcon}</a>
+            <a href="${base}industries.html" class="pwc-menu-link">Industries &amp; Use Cases ${extIcon}</a>
+            <a href="${base}careers.html" class="pwc-menu-link">Careers at Waydart ${extIcon}</a>
+            <a href="${base}who-we-are.html" class="pwc-menu-link">Target Audience &amp; Partners ${extIcon}</a>
+            <a href="${base}who-we-are.html" class="pwc-menu-link">Global Delivery Focus (India, US, DE, FR, MEA) ${extIcon}</a>
+            <a href="${base}contact-us.html" class="pwc-menu-link">Contact Our Team ${extIcon}</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-about" class="pwc-mega-panel">
+        <div class="container">
+          <div class="mega-section-head">
+            <span class="mega-section-title">About Waydart</span>
+            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+          </div>
+          <div class="pwc-links-grid">
+            <a href="${base}about-waydart.html" class="pwc-menu-link">Engineering Possibilities. Enabling Progress. ${extIcon}</a>
+            <a href="${base}about-waydart.html" class="pwc-menu-link">Vision, Mission &amp; Core Values ${extIcon}</a>
+            <a href="${base}what-we-do.html" class="pwc-menu-link">Five Business Verticals Overview ${extIcon}</a>
+            <a href="${base}products.html" class="pwc-menu-link">Digital Product Portfolio ${extIcon}</a>
+            <a href="${base}services/gcc-managed-services.html" class="pwc-menu-link">Waydart Global Capability Centre ${extIcon}</a>
+            <a href="${base}contact-us.html" class="pwc-menu-link">Discuss Your Project ${extIcon}</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-resources" class="pwc-mega-panel">
+        <div class="container">
+          <div class="mega-section-head">
+            <span class="mega-section-title">Resources &amp; Insights</span>
+            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+          </div>
+          <div class="pwc-links-grid">
+            <a href="${base}resources.html" class="pwc-menu-link">Ideas, Insights &amp; Perspectives ${extIcon}</a>
+            <a href="${base}resources.html" class="pwc-menu-link">Enterprise AI Adoption &amp; Agentic Workflows ${extIcon}</a>
+            <a href="${base}resources.html" class="pwc-menu-link">Modern Test Automation &amp; Release Confidence ${extIcon}</a>
+            <a href="${base}resources.html" class="pwc-menu-link">Search Visibility Across SEO, GEO &amp; AEO ${extIcon}</a>
+            <a href="${base}privacy-policy.html" class="pwc-menu-link">Privacy Policy ${extIcon}</a>
+            <a href="${base}terms-of-use.html" class="pwc-menu-link">Terms of Use ${extIcon}</a>
+          </div>
+        </div>
+      </div>
+    </div>`;
+
+    const onScroll = () => headerEl.classList.toggle('scrolled', window.scrollY > 12);
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
+  }
+
+  // PwC-Style Multi-Tab Click-Triggered Full-Width Mega-Drawer
+  const megaTriggers = Array.from(document.querySelectorAll('[data-mega-panel]'));
+  const megaDrawer = document.getElementById('what-we-do-drawer');
+  const megaPanels = Array.from(document.querySelectorAll('.pwc-mega-panel'));
+
+  const closeMegaDrawer = () => {
+    if (!megaDrawer) return;
+    megaDrawer.classList.remove('open');
+    megaTriggers.forEach((btn) => {
+      btn.classList.remove('menu-open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  };
+
+  if (megaTriggers.length > 0 && megaDrawer) {
+    megaTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const panelId = trigger.dataset.megaPanel;
+        const isAlreadyOpen = trigger.classList.contains('menu-open') && megaDrawer.classList.contains('open');
+
+        if (isAlreadyOpen) {
+          closeMegaDrawer();
+          return;
+        }
+
+        megaTriggers.forEach((btn) => {
+          btn.classList.remove('menu-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+
+        trigger.classList.add('menu-open');
+        trigger.setAttribute('aria-expanded', 'true');
+
+        if (megaPanels.length > 0 && panelId) {
+          megaPanels.forEach((p) => p.classList.toggle('active', p.id === panelId));
+        }
+
+        megaDrawer.classList.add('open');
+      });
+    });
+
+    megaDrawer.querySelectorAll('[data-close-mega]').forEach((btn) => {
+      btn.addEventListener('click', closeMegaDrawer);
+    });
+
+    document.addEventListener('click', (e) => {
+      const clickedTrigger = megaTriggers.some((t) => t === e.target || t.contains(e.target));
+      if (megaDrawer.classList.contains('open') && !megaDrawer.contains(e.target) && !clickedTrigger) {
+        closeMegaDrawer();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeMegaDrawer();
+    });
   }
 
   // Mobile navigation drawer
   const mobileToggle = document.querySelector('.mobile-toggle');
   const mobileDrawer = document.querySelector('.mobile-drawer');
-  const closeMobileDrawer = () => {
-    if (mobileDrawer && mobileDrawer.classList.contains('open')) {
-      mobileDrawer.classList.remove('open');
-      if (mobileToggle) mobileToggle.setAttribute('aria-expanded', 'false');
-      document.body.style.overflow = '';
-    }
-  };
   if (mobileToggle && mobileDrawer) {
     mobileToggle.addEventListener('click', () => {
       const isOpen = mobileDrawer.classList.toggle('open');
@@ -26,316 +211,31 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Smooth Anchor Scroll & Animated Sliding Nav Indicator (Scroll-Spy)
-  const navDesktop = document.querySelector('.nav-desktop');
-  const navLinks = Array.from(document.querySelectorAll('.nav-desktop .nav-link'));
-  const spySections = Array.from(document.querySelectorAll('section[data-nav]'));
-
-  let navIndicator = null;
-  if (navDesktop && navLinks.length > 0) {
-    navIndicator = document.createElement('span');
-    navIndicator.className = 'nav-indicator';
-    navIndicator.setAttribute('aria-hidden', 'true');
-    navDesktop.appendChild(navIndicator);
-  }
-
-  const moveNavIndicator = (activeLink) => {
-    if (!navIndicator || !activeLink || !navDesktop) return;
-    const navRect = navDesktop.getBoundingClientRect();
-    const linkRect = activeLink.getBoundingClientRect();
-    const x = linkRect.left - navRect.left;
-    navIndicator.style.width = `${linkRect.width}px`;
-    navIndicator.style.transform = `translate3d(${x}px, 0, 0)`;
-    navIndicator.style.opacity = '1';
-  };
-
-  // Custom RAF Eased Smooth Scroll (works smoothly regardless of OS reduced-motion settings)
-  let scrollAnimId = null;
-  const smoothScrollTo = (targetY, duration = 780) => {
-    if (scrollAnimId) cancelAnimationFrame(scrollAnimId);
-    const startY = window.scrollY;
-    const diff = targetY - startY;
-    if (Math.abs(diff) < 2) return;
-    const startTime = performance.now();
-
-    const easeInOutCubic = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
-
-    const step = (now) => {
-      const elapsed = now - startTime;
-      const progress = Math.min(1, elapsed / duration);
-      const eased = easeInOutCubic(progress);
-      window.scrollTo(0, startY + diff * eased);
-      if (progress < 1) {
-        scrollAnimId = requestAnimationFrame(step);
-      } else {
-        scrollAnimId = null;
-      }
-    };
-    scrollAnimId = requestAnimationFrame(step);
-  };
-
-  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-    anchor.addEventListener('click', (e) => {
-      const id = anchor.getAttribute('href');
-      if (!id || id === '#') return;
-      const targetEl = document.querySelector(id);
-      if (!targetEl) return;
-      e.preventDefault();
-      closeMobileDrawer();
-
-      const headerOffset = 80;
-      const top = Math.max(0, targetEl.getBoundingClientRect().top + window.scrollY - headerOffset);
-      smoothScrollTo(top, 780);
-
-      // Optional: if link specifies a Kumo hub vertical, focus it
-      const hubTarget = anchor.dataset.selectHub;
-      if (hubTarget) {
-        const matchingCard = document.querySelector(`.kumo-arc-card[data-hub="${hubTarget}"]`);
-        if (matchingCard) matchingCard.dispatchEvent(new Event('mouseenter'));
-      }
-    });
-  });
-
-  if (spySections.length > 0 && navLinks.length > 0) {
-    const updateActiveNav = () => {
-      const scrollPos = window.scrollY + 140;
-      let currentId = spySections[0].id;
-      spySections.forEach((sec) => {
-        if (sec.offsetTop <= scrollPos) {
-          currentId = sec.dataset.nav || sec.id;
-        }
-      });
-      let activeLink = navLinks[0];
-      navLinks.forEach((link) => {
-        const isMatch = link.getAttribute('href') === `#${currentId}`;
-        link.classList.toggle('active', isMatch);
-        if (isMatch) activeLink = link;
-      });
-      moveNavIndicator(activeLink);
-    };
-    window.addEventListener('scroll', updateActiveNav, { passive: true });
-    window.addEventListener('resize', () => {
-      const activeLink = navLinks.find((l) => l.classList.contains('active')) || navLinks[0];
-      moveNavIndicator(activeLink);
-    });
-    updateActiveNav();
-  }
-
-  // Fluid scroll-triggered reveals
-  const revealEls = document.querySelectorAll('.reveal');
-  if (revealEls.length > 0 && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in-view');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
-    );
-    revealEls.forEach((el) => observer.observe(el));
-  } else {
-    revealEls.forEach((el) => el.classList.add('in-view'));
-  }
-
-  // Hero Interactive Vertical Stage (Kumo + Zajno motion)
-  const stageTriggers = document.querySelectorAll('.stage-trigger');
-  const stagePanels = document.querySelectorAll('.stage-panel');
-  stageTriggers.forEach((trigger) => {
-    const activateStage = () => {
-      const target = trigger.dataset.stage;
-      stageTriggers.forEach((t) => {
-        t.classList.remove('active');
-        t.setAttribute('aria-selected', 'false');
-      });
-      stagePanels.forEach((p) => p.classList.remove('active'));
-      trigger.classList.add('active');
-      trigger.setAttribute('aria-selected', 'true');
-      const panel = document.getElementById(target);
-      if (panel) panel.classList.add('active');
-    };
-    trigger.addEventListener('click', activateStage);
-    trigger.addEventListener('mouseenter', activateStage);
-  });
-
-  // Subtle mouse-driven depth on Hero stage
-  const heroSection = document.querySelector('.hero');
-  const stageWrap = document.querySelector('.hero-stage-wrap');
-  if (heroSection && stageWrap && window.matchMedia('(pointer: fine)').matches) {
-    heroSection.addEventListener('mousemove', (e) => {
-      const rect = heroSection.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width - 0.5;
-      const y = (e.clientY - rect.top) / rect.height - 0.5;
-      stageWrap.style.transform = `translate3d(${x * 8}px, ${y * 8}px, 0)`;
-    });
-    heroSection.addEventListener('mouseleave', () => {
-      stageWrap.style.transform = 'translate3d(0, 0, 0)';
-    });
-  }
-
-  // Kumo-Inspired Continuous Curved-Arc Sliding Animation + Center Waydart Hub (Seamless Infinite Loop)
-  const arcViewport = document.querySelector('.kumo-arc-viewport');
-  const arcCards = Array.from(document.querySelectorAll('.kumo-arc-card'));
-  const hubPanels = document.querySelectorAll('.kumo-hub-panel');
-  const hubCounter = document.querySelector('.kumo-hub-counter');
-
-  if (arcViewport && arcCards.length > 0) {
-    const total = arcCards.length; // 10 cards (2 sets of 5) so wrap happens completely off-screen
-    let progress = 0;
-    let targetSpeed = 0.24;
-    let currentSpeed = 0.24;
-    let lastTime = performance.now();
-    let currentActiveHub = '';
-
-    const activateHub = (card) => {
-      const targetId = card.dataset.hub;
-      if (targetId === currentActiveHub) return;
-      currentActiveHub = targetId;
-      const numLabel = card.dataset.num || '01';
-
-      arcCards.forEach((c) => c.classList.toggle('active', c.dataset.hub === targetId));
-      hubPanels.forEach((p) => p.classList.remove('active'));
-
-      const panel = document.getElementById(targetId);
-      if (panel) panel.classList.add('active');
-      if (hubCounter) hubCounter.textContent = `${numLabel} / 05`;
-    };
-
-    const renderArc = (now) => {
-      const dt = Math.min(0.05, (now - lastTime) / 1000);
-      lastTime = now;
-
-      // Smooth velocity easing (no abrupt stop/start)
-      currentSpeed += (targetSpeed - currentSpeed) * Math.min(1, dt * 6);
-      progress = (progress + dt * currentSpeed) % total;
-
-      const vw = arcViewport.clientWidth || 1200;
-      const spacingX = Math.min(vw * 0.225, 275); // balanced spacing for larger background cards
-
-      let closestCard = arcCards[0];
-      let minDist = Infinity;
-
-      arcCards.forEach((card, i) => {
-        let offset = (i - progress) % total;
-        if (offset > total / 2) offset -= total;
-        if (offset < -total / 2) offset += total;
-
-        const absOff = Math.abs(offset);
-
-        // Smoothly fade out on far left (-2.5) and fade in on far right (+2.5) as a complete cycle
-        if (absOff > 2.65) {
-          card.style.opacity = '0';
-          card.style.pointerEvents = 'none';
-          return;
-        }
-
-        const x = offset * spacingX;
-        const y = absOff * absOff * 24 - 28;
-        const rotate = offset * 6.5;
-        const scale = Math.max(0.8, 1.02 - absOff * 0.06);
-        const opacity = absOff > 2.0 ? Math.max(0, 1 - (absOff - 2.0) / 0.65) : 1;
-
-        card.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) rotate(${rotate.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
-        card.style.opacity = opacity.toFixed(3);
-        card.style.zIndex = String(Math.round(10 - absOff * 2));
-        card.style.pointerEvents = opacity > 0.2 ? 'auto' : 'none';
-
-        if (absOff < minDist) {
-          minDist = absOff;
-          closestCard = card;
-        }
-      });
-
-      if (targetSpeed > 0.05) {
-        activateHub(closestCard);
-      }
-
-      requestAnimationFrame(renderArc);
-    };
-
-    arcCards.forEach((card) => {
-      card.addEventListener('mouseenter', () => {
-        targetSpeed = 0;
-        activateHub(card);
-      });
-      card.addEventListener('mouseleave', () => {
-        targetSpeed = 0.24;
-      });
+  // Staggered Scroll Reveal for Image Cards (PwC Editorial Motion)
+  const imageCards = Array.from(document.querySelectorAll('.editorial-card')).filter((c) => c.querySelector('.card-visual'));
+  if (imageCards.length > 0) {
+    imageCards.forEach((card, idx) => {
+      card.classList.add('card-reveal');
+      card.style.transitionDelay = `${(idx % 3) * 80}ms`;
     });
 
-    const centerHub = document.querySelector('.kumo-center-hub');
-    if (centerHub) {
-      centerHub.addEventListener('mouseenter', () => { targetSpeed = 0; });
-      centerHub.addEventListener('mouseleave', () => { targetSpeed = 0.24; });
+    if ('IntersectionObserver' in window) {
+      const cardObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in-view');
+              setTimeout(() => { entry.target.style.transitionDelay = '0ms'; }, 600);
+              cardObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+      );
+      imageCards.forEach((c) => cardObserver.observe(c));
+    } else {
+      imageCards.forEach((c) => c.classList.add('in-view'));
     }
-
-    requestAnimationFrame(renderArc);
-  }
-
-  // Our Approach 4-Step Interactive Pipeline
-  const approachSteps = document.querySelectorAll('.approach-step');
-  approachSteps.forEach((step) => {
-    step.addEventListener('mouseenter', () => {
-      approachSteps.forEach((s) => s.classList.remove('active'));
-      step.classList.add('active');
-    });
-  });
-
-  // Technology Ecosystem — Smooth JS-Driven Alternating Infinite Marquee (Left-to-Right & Right-to-Left)
-  const marqueeRows = Array.from(document.querySelectorAll('.marquee-row'));
-  if (marqueeRows.length > 0) {
-    const marqueeState = marqueeRows.map((row, index) => {
-      const track = row.querySelector('.marquee-track');
-      const group = track?.querySelector('.marquee-group');
-      if (!track || !group) return null;
-
-      const baseItems = group.innerHTML;
-      while (group.scrollWidth < 1600) {
-        group.insertAdjacentHTML('beforeend', baseItems);
-      }
-      const clone = group.cloneNode(true);
-      clone.setAttribute('aria-hidden', 'true');
-      track.appendChild(clone);
-
-      const isReverse = row.classList.contains('reverse');
-      const halfWidth = group.scrollWidth;
-      const speed = 42 + (index % 3) * 8; // px per second
-      const state = {
-        track,
-        halfWidth,
-        x: isReverse ? -halfWidth : 0,
-        dir: isReverse ? 1 : -1, // 1 = left-to-right, -1 = right-to-left
-        speed,
-        paused: false,
-      };
-
-      row.addEventListener('mouseenter', () => { state.paused = true; });
-      row.addEventListener('mouseleave', () => { state.paused = false; });
-      return state;
-    }).filter(Boolean);
-
-    let lastMarqueeTime = performance.now();
-    const tickMarquee = (now) => {
-      const dt = Math.min(0.05, (now - lastMarqueeTime) / 1000);
-      lastMarqueeTime = now;
-
-      marqueeState.forEach((s) => {
-        if (s.paused) return;
-        s.x += s.dir * s.speed * dt;
-        if (s.dir === -1 && s.x <= -s.halfWidth) {
-          s.x += s.halfWidth;
-        } else if (s.dir === 1 && s.x >= 0) {
-          s.x -= s.halfWidth;
-        }
-        s.track.style.transform = `translate3d(${s.x.toFixed(1)}px, 0, 0)`;
-      });
-
-      requestAnimationFrame(tickMarquee);
-    };
-
-    requestAnimationFrame(tickMarquee);
   }
 
   // FAQ Accordions

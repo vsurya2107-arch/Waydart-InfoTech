@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" role="img" aria-label="Waydart Global Capability Centre and Managed Services">
+  <rect width="400" height="180" fill="#0C1735"/>
+  <!-- Global Capability Centre Hub & Satellite Network -->
+  <circle cx="200" cy="90" r="64" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <circle cx="200" cy="90" r="40" fill="none" stroke="rgba(37,99,235,0.45)" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="200" y1="90" x2="108" y2="52" stroke="#2563EB" stroke-width="1.8"/>
+  <line x1="200" y1="90" x2="292" y2="52" stroke="#2563EB" stroke-width="1.8"/>
+  <line x1="200" y1="90" x2="108" y2="128" stroke="#F97316" stroke-width="1.8"/>
+  <line x1="200" y1="90" x2="292" y2="128" stroke="#F97316" stroke-width="1.8"/>
+  <!-- Satellite Engineering Team Nodes -->
+  <circle cx="108" cy="52" r="11" fill="#13224A" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="292" cy="52" r="11" fill="#13224A" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="108" cy="128" r="11" fill="#13224A" stroke="#F97316" stroke-width="2"/>
+  <circle cx="292" cy="128" r="11" fill="#13224A" stroke="#F97316" stroke-width="2"/>
+  <!-- Central GCC Hub -->
+  <circle cx="200" cy="90" r="20" fill="#2563EB"/>
+  <circle cx="200" cy="90" r="8" fill="#F97316"/>
+</svg>

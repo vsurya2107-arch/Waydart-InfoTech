@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" role="img" aria-label="AI Engineering and Digital Transformation">
+  <rect width="400" height="180" fill="#0C1735"/>
+  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+    <line x1="0" y1="45" x2="400" y2="45"/><line x1="0" y1="90" x2="400" y2="90"/><line x1="0" y1="135" x2="400" y2="135"/>
+    <line x1="80" y1="0" x2="80" y2="180"/><line x1="160" y1="0" x2="160" y2="180"/><line x1="240" y1="0" x2="240" y2="180"/><line x1="320" y1="0" x2="320" y2="180"/>
+  </g>
+  <!-- Agentic Workflow & RAG Connection Paths -->
+  <path d="M72 90 C120 45, 150 45, 200 90 C250 135, 280 135, 328 90" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+  <path d="M72 90 C120 135, 150 135, 200 90 C250 45, 280 45, 328 90" fill="none" stroke="rgba(249,115,22,0.75)" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Data & LLM Nodes -->
+  <rect x="44" y="68" width="56" height="44" rx="6" fill="#13224A" stroke="#3B82F6" stroke-width="1.5"/>
+  <circle cx="72" cy="90" r="6" fill="#60A5FA"/>
+  <circle cx="200" cy="90" r="24" fill="#13224A" stroke="#F97316" stroke-width="2.5"/>
+  <circle cx="200" cy="90" r="9" fill="#F97316"/>
+  <rect x="300" y="68" width="56" height="44" rx="6" fill="#13224A" stroke="#3B82F6" stroke-width="1.5"/>
+  <path d="M318 90 L326 98 L340 82" fill="none" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

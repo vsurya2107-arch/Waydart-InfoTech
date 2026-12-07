@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -16,23 +16,48 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-logo"><img src="assets/images/logo-light.svg" alt="Waydart - Connecting Intelligence"></a>
-      <nav class="nav-desktop">
+      <nav class="nav-desktop" aria-label="Main Navigation">
         <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
-        <div class="nav-item"><a href="what-we-do.html" class="nav-link">What We Do</a></div>
+        <div class="nav-item"><button type="button" id="what-we-do-trigger" class="nav-link" aria-expanded="false" aria-controls="what-we-do-drawer">What We Do <span class="nav-chevron">&#9662;</span></button></div>
         <div class="nav-item"><a href="who-we-are.html" class="nav-link">Who We Are</a></div>
         <div class="nav-item"><a href="about-waydart.html" class="nav-link">About Waydart</a></div>
         <div class="nav-item"><a href="resources.html" class="nav-link">Resources</a></div>
         <div class="nav-item"><a href="contact-us.html" class="nav-link">Contact Us</a></div>
       </nav>
-      <div class="header-actions"><a href="contact-us.html" class="btn btn-primary btn-sm">Discuss Your Project</a></div>
+      <div class="header-actions"><a href="contact-us.html" class="btn btn-blue btn-sm">Discuss Your Project</a><button class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">Menu</button></div>
+    </div>
+    <div id="what-we-do-drawer" class="mega-drawer" role="region" aria-label="Services and Products Menu">
+      <div class="container mega-drawer-grid">
+        <div>
+          <div class="mega-section-head"><span class="mega-section-title">Enterprise Services &amp; Capabilities</span><a href="what-we-do.html" style="font-size: 0.82rem; font-weight: 600; color: var(--blue);">View All Services &rarr;</a></div>
+          <div class="mega-services-grid">
+            <a href="services/ai-engineering.html" class="mega-service-card"><div class="mega-service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none"><circle cx="24" cy="24" r="18" stroke="#2563EB" stroke-width="2.2" stroke-dasharray="4 3"/><circle cx="24" cy="24" r="7" fill="#0C1735"/><circle cx="24" cy="24" r="3" fill="#F97316"/></svg></div><div><strong>AI Engineering &amp; Digital Transformation</strong><span>Generative AI, AI agents, agentic workflows, LLM applications and RAG solutions.</span></div></a>
+            <a href="services/software-development-quality-engineering.html" class="mega-service-card"><div class="mega-service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none"><rect x="6" y="10" width="36" height="28" rx="5" stroke="#0C1735" stroke-width="2.4"/><path d="M20.5 24.5L23 27L28.5 21" stroke="#F97316" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><strong>Software Development &amp; Quality Engineering</strong><span>Custom software, web &amp; mobile, SaaS engineering, test automation and security testing.</span></div></a>
+            <a href="services/sap-enterprise-applications.html" class="mega-service-card"><div class="mega-service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none"><polygon points="24,6 40,15 24,24 8,15" fill="#2563EB"/><polygon points="8,18 24,27 24,42 8,33" fill="#0C1735"/><polygon points="40,18 24,27 24,42 40,33" fill="#F97316"/></svg></div><div><strong>SAP Solutions &amp; Enterprise Applications</strong><span>SAP S/4HANA, BTP, Ariba, ERP migration, Dynamics 365, Oracle, Salesforce and AMS.</span></div></a>
+            <a href="services/gcc-managed-services.html" class="mega-service-card"><div class="mega-service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none"><circle cx="24" cy="24" r="17" stroke="#0C1735" stroke-width="2.2"/><circle cx="24" cy="24" r="4.2" fill="#F97316"/></svg></div><div><strong>GCC &amp; Managed Services</strong><span>Waydart Global Capability Centre setup support, dedicated engineering teams and tech operations.</span></div></a>
+            <a href="services/digital-presence-growth-management.html" class="mega-service-card" style="grid-column: 1 / -1;"><div class="mega-service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none"><rect x="8" y="28" width="7" height="12" rx="2" fill="#0C1735"/><rect x="20" y="21" width="7" height="19" rx="2" fill="#2563EB"/><rect x="32" y="13" width="7" height="27" rx="2" fill="#F97316"/></svg></div><div><strong>Digital Presence &amp; Growth Management</strong><span>Build Your Brand. Strengthen Your Presence. Accelerate Your Growth â€” websites, SEO, GEO, AEO and analytics.</span></div></a>
+          </div>
+        </div>
+        <div class="mega-products-panel">
+          <div class="mega-section-head"><span class="mega-section-title">Products</span><button type="button" id="mega-close-btn" class="mega-close-btn" aria-label="Close menu">&times;</button></div>
+          <a href="products/product-1.html" class="mega-product-card"><div class="mega-product-head"><strong>Product 1</strong></div><p>Product overview and key capabilities will be added once finalised.</p><span class="mega-product-link">Learn More &rarr;</span></a>
+          <a href="products/product-2.html" class="mega-product-card"><div class="mega-product-head"><strong>Product 2</strong></div><p>Product overview and key capabilities will be added once finalised.</p><span class="mega-product-link">Learn More &rarr;</span></a>
+          <a href="products.html" style="display: inline-block; margin-top: 6px; font-size: 0.86rem; font-weight: 700; color: var(--navy);">Explore Products &rarr;</a>
+        </div>
+      </div>
     </div>
   </header>
 
   <section class="page-hero">
     <div class="container">
-      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Careers</span></div>
       <h1>Careers at Waydart Infotech Solutions</h1>
-      <p>Build enterprise software, AI systems, SAP solutions and digital growth platforms alongside an engineering-led team.</p>
+      <div class="page-hero-banner">
+        <img src="assets/images/photos/banner-careers.jpg" alt="Collaborative engineering team brainstorming at Waydart Infotech Solutions" class="page-hero-banner-img">
+        <div class="page-hero-banner-content">
+          <span class="page-hero-kicker">Life &amp; Engineering Culture</span>
+          <p>Join an engineering-led team building production AI workflows, scalable cloud and SaaS applications, SAP enterprise modernisations, dedicated Global Capability Centres and high-impact digital growth platforms for global clients across India, Europe, the US and MEA.</p>
+        </div>
+      </div>
     </div>
   </section>
 

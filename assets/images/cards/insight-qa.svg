@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" role="img" aria-label="Modern Test Automation and Release Confidence">
+  <rect width="400" height="180" fill="#F1F5F9"/>
+  <rect x="46" y="34" width="308" height="112" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- 3 Automated Test Pipeline Stages -->
+  <rect x="70" y="64" width="70" height="52" rx="6" fill="#0C1735"/>
+  <path d="M94 90 L102 98 L116 82" fill="none" stroke="#22C55E" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="140" y1="90" x2="165" y2="90" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="165" y="64" width="70" height="52" rx="6" fill="#2563EB"/>
+  <path d="M189 90 L197 98 L211 82" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="235" y1="90" x2="260" y2="90" stroke="#F97316" stroke-width="2.5"/>
+  <rect x="260" y="64" width="70" height="52" rx="6" fill="#F97316"/>
+  <path d="M284 90 L292 98 L306 82" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

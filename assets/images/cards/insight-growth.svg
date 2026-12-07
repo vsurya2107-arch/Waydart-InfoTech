@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" role="img" aria-label="Search Visibility Across SEO, GEO and AEO">
+  <rect width="400" height="180" fill="#0C1735"/>
+  <!-- Search / Discovery Concentric Signals -->
+  <circle cx="148" cy="90" r="46" fill="none" stroke="rgba(37,99,235,0.45)" stroke-width="2"/>
+  <circle cx="148" cy="90" r="28" fill="#13224A" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="148" cy="90" r="10" fill="#F97316"/>
+  <!-- Structured Answer & Visibility Bars -->
+  <rect x="224" y="54" width="124" height="14" rx="4" fill="#2563EB"/>
+  <rect x="224" y="83" width="100" height="14" rx="4" fill="#F97316"/>
+  <rect x="224" y="112" width="136" height="14" rx="4" fill="rgba(255,255,255,0.22)"/>
+</svg>

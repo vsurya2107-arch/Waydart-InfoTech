@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" role="img" aria-label="SAP Solutions and Enterprise Applications">
+  <rect width="400" height="180" fill="#F1F5F9"/>
+  <!-- Enterprise Integration Lines -->
+  <line x1="90" y1="90" x2="200" y2="90" stroke="#2563EB" stroke-width="2.5"/>
+  <line x1="200" y1="90" x2="310" y2="52" stroke="#2563EB" stroke-width="2"/>
+  <line x1="200" y1="90" x2="310" y2="128" stroke="#F97316" stroke-width="2"/>
+  <!-- Left Module -->
+  <rect x="44" y="64" width="64" height="52" rx="6" fill="#FFFFFF" stroke="#0C1735" stroke-width="2"/>
+  <rect x="56" y="78" width="40" height="6" rx="2" fill="#0C1735"/>
+  <rect x="56" y="92" width="28" height="6" rx="2" fill="#94A3B8"/>
+  <!-- Central ERP Isometric Core -->
+  <g transform="translate(168, 52)">
+    <polygon points="32,0 64,18 32,36 0,18" fill="#2563EB"/>
+    <polygon points="0,22 32,40 32,74 0,56" fill="#0C1735"/>
+    <polygon points="64,22 32,40 32,74 64,56" fill="#F97316"/>
+  </g>
+  <!-- Right Enterprise Modules -->
+  <rect x="292" y="32" width="64" height="40" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="304" y="48" width="40" height="7" rx="2" fill="#2563EB"/>
+  <rect x="292" y="108" width="64" height="40" rx="6" fill="#0C1735"/>
+  <rect x="304" y="124" width="40" height="7" rx="2" fill="#F97316"/>
+</svg>

@@ -34,77 +34,278 @@
 </head>
 <body>
 
-  <!-- 01. Header -->
+  <!-- 01. PwC-Style Header + Click-Triggered Full-Width Mega-Drawer -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#home" class="brand-logo" aria-label="Waydart Infotech Solutions Home">
+      <a href="index.html" class="brand-logo" aria-label="Waydart Infotech Solutions Home">
         <img src="assets/images/logo-light.svg" alt="Waydart - Connecting Intelligence">
       </a>
 
       <nav class="nav-desktop" aria-label="Main Navigation">
         <div class="nav-item">
-          <a href="#home" class="nav-link active">Home</a>
+          <a href="index.html" class="nav-link active">Home</a>
         </div>
         <div class="nav-item">
-          <a href="#what-we-do" class="nav-link">What We Do</a>
+          <button type="button" data-mega-panel="panel-what-we-do" class="nav-link" aria-expanded="false" aria-controls="what-we-do-drawer">
+            What We Do <span class="nav-chevron">&#9662;</span>
+          </button>
         </div>
         <div class="nav-item">
-          <a href="#who-we-are" class="nav-link">Who We Are</a>
+          <button type="button" data-mega-panel="panel-who-we-are" class="nav-link" aria-expanded="false" aria-controls="what-we-do-drawer">
+            Who We Are <span class="nav-chevron">&#9662;</span>
+          </button>
         </div>
         <div class="nav-item">
-          <a href="#about-waydart" class="nav-link">About Waydart</a>
+          <button type="button" data-mega-panel="panel-about" class="nav-link" aria-expanded="false" aria-controls="what-we-do-drawer">
+            About Waydart <span class="nav-chevron">&#9662;</span>
+          </button>
         </div>
         <div class="nav-item">
-          <a href="#resources" class="nav-link">Resources</a>
+          <button type="button" data-mega-panel="panel-resources" class="nav-link" aria-expanded="false" aria-controls="what-we-do-drawer">
+            Resources <span class="nav-chevron">&#9662;</span>
+          </button>
         </div>
         <div class="nav-item">
-          <a href="#contact-us" class="nav-link">Contact Us</a>
+          <a href="contact-us.html" class="nav-link">Contact Us</a>
         </div>
       </nav>
 
       <div class="header-actions">
-        <a href="#contact-us" class="btn btn-primary btn-sm">Discuss Your Project</a>
+        <a href="contact-us.html" class="btn btn-blue btn-sm">Discuss Your Project</a>
         <button class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+
+    <!-- PwC-Style Multi-Tab Full-Width Mega-Drawer -->
+    <div id="what-we-do-drawer" class="mega-drawer" role="region" aria-label="Waydart Navigation Menu">
+      <!-- Panel 1: What We Do -->
+      <div id="panel-what-we-do" class="pwc-mega-panel active">
+        <div class="container mega-drawer-grid">
+          <div>
+            <div class="mega-section-head">
+              <span class="mega-section-title">Enterprise Services &amp; Capabilities</span>
+              <a href="what-we-do.html" style="font-size: 0.82rem; font-weight: 600; color: var(--blue);">View All Services &rarr;</a>
+            </div>
+
+            <div class="mega-services-grid">
+              <a href="services/ai-engineering.html" class="mega-service-card">
+                <div class="mega-service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="34" height="34" fill="none">
+                    <circle cx="24" cy="24" r="18" stroke="#2563EB" stroke-width="2.2" stroke-dasharray="4 3"/>
+                    <circle cx="24" cy="24" r="7" fill="#0C1735"/>
+                    <circle cx="24" cy="24" r="3" fill="#F97316"/>
+                    <circle cx="24" cy="6" r="3" fill="#2563EB"/>
+                    <circle cx="40" cy="33" r="3" fill="#2563EB"/>
+                    <circle cx="8" cy="33" r="3" fill="#F97316"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>AI Engineering &amp; Digital Transformation</strong>
+                  <span>Generative AI, AI agents, agentic workflows, LLM applications and RAG solutions.</span>
+                </div>
+              </a>
+
+              <a href="services/software-development-quality-engineering.html" class="mega-service-card">
+                <div class="mega-service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="34" height="34" fill="none">
+                    <rect x="6" y="10" width="36" height="28" rx="5" stroke="#0C1735" stroke-width="2.4"/>
+                    <path d="M16 20L11.5 24L16 28" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M32 20L36.5 24L32 28" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M20.5 24.5L23 27L28.5 21" stroke="#F97316" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Software Development &amp; Quality Engineering</strong>
+                  <span>Custom software, web &amp; mobile, SaaS engineering, test automation and security testing.</span>
+                </div>
+              </a>
+
+              <a href="services/sap-enterprise-applications.html" class="mega-service-card">
+                <div class="mega-service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="34" height="34" fill="none">
+                    <polygon points="24,6 40,15 24,24 8,15" fill="#2563EB"/>
+                    <polygon points="8,18 24,27 24,42 8,33" fill="#0C1735"/>
+                    <polygon points="40,18 24,27 24,42 40,33" fill="#F97316"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>SAP Solutions &amp; Enterprise Applications</strong>
+                  <span>SAP S/4HANA, BTP, Ariba, ERP migration, Dynamics 365, Oracle, Salesforce and AMS.</span>
+                </div>
+              </a>
+
+              <a href="services/gcc-managed-services.html" class="mega-service-card">
+                <div class="mega-service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="34" height="34" fill="none">
+                    <circle cx="24" cy="24" r="17" stroke="#0C1735" stroke-width="2.2"/>
+                    <ellipse cx="24" cy="24" rx="8" ry="17" stroke="#2563EB" stroke-width="2"/>
+                    <line x1="7" y1="24" x2="41" y2="24" stroke="#2563EB" stroke-width="2"/>
+                    <circle cx="24" cy="24" r="4.2" fill="#F97316"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>GCC &amp; Managed Services</strong>
+                  <span>Waydart Global Capability Centre setup support, dedicated engineering teams and tech operations.</span>
+                </div>
+              </a>
+
+              <a href="services/digital-presence-growth-management.html" class="mega-service-card" style="grid-column: 1 / -1;">
+                <div class="mega-service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="34" height="34" fill="none">
+                    <rect x="8" y="28" width="7" height="12" rx="2" fill="#0C1735"/>
+                    <rect x="20" y="21" width="7" height="19" rx="2" fill="#2563EB"/>
+                    <rect x="32" y="13" width="7" height="27" rx="2" fill="#F97316"/>
+                    <path d="M10 21L22 14L36 8" stroke="#0C1735" stroke-width="2.4" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Digital Presence &amp; Growth Management</strong>
+                  <span>Build Your Brand. Strengthen Your Presence. Accelerate Your Growth — corporate websites, SEO, GEO, AEO, social media and analytics.</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="mega-products-panel">
+            <div class="mega-section-head">
+              <span class="mega-section-title">Products</span>
+              <button type="button" id="mega-close-btn" class="mega-close-btn" aria-label="Close menu">&times;</button>
+            </div>
+
+            <a href="products/product-1.html" class="mega-product-card">
+              <div class="mega-product-head">
+                <strong>Product 1</strong>
+              </div>
+              <p>Product overview and key capabilities will be added once finalised.</p>
+              <span class="mega-product-link">Learn More &rarr;</span>
+            </a>
+
+            <a href="products/product-2.html" class="mega-product-card">
+              <div class="mega-product-head">
+                <strong>Product 2</strong>
+              </div>
+              <p>Product overview and key capabilities will be added once finalised.</p>
+              <span class="mega-product-link">Learn More &rarr;</span>
+            </a>
+
+            <a href="products.html" style="display: inline-block; margin-top: 6px; font-size: 0.86rem; font-weight: 700; color: var(--navy);">
+              Explore Products &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: Who We Are -->
+      <div id="panel-who-we-are" class="pwc-mega-panel">
+        <div class="container">
+          <div class="mega-section-head">
+            <span class="mega-section-title">Who We Are</span>
+            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+          </div>
+          <div class="pwc-links-grid">
+            <a href="who-we-are.html" class="pwc-menu-link">Company Profile &amp; Identity <span>&rsaquo;</span></a>
+            <a href="industries.html" class="pwc-menu-link">Industries &amp; Use Cases <span>&rsaquo;</span></a>
+            <a href="careers.html" class="pwc-menu-link">Careers at Waydart <span>&rsaquo;</span></a>
+            <a href="who-we-are.html" class="pwc-menu-link">Target Audience &amp; Partners <span>&rsaquo;</span></a>
+            <a href="who-we-are.html" class="pwc-menu-link">Global Delivery Focus (India, US, DE, FR, MEA) <span>&rsaquo;</span></a>
+            <a href="contact-us.html" class="pwc-menu-link">Contact Our Team <span>&rsaquo;</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: About Waydart -->
+      <div id="panel-about" class="pwc-mega-panel">
+        <div class="container">
+          <div class="mega-section-head">
+            <span class="mega-section-title">About Waydart</span>
+            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+          </div>
+          <div class="pwc-links-grid">
+            <a href="about-waydart.html" class="pwc-menu-link">Engineering Possibilities. Enabling Progress. <span>&rsaquo;</span></a>
+            <a href="about-waydart.html" class="pwc-menu-link">Vision, Mission &amp; Core Values <span>&rsaquo;</span></a>
+            <a href="what-we-do.html" class="pwc-menu-link">Five Business Verticals Overview <span>&rsaquo;</span></a>
+            <a href="products.html" class="pwc-menu-link">Digital Product Portfolio <span>&rsaquo;</span></a>
+            <a href="services/gcc-managed-services.html" class="pwc-menu-link">Waydart Global Capability Centre <span>&rsaquo;</span></a>
+            <a href="contact-us.html" class="pwc-menu-link">Discuss Your Project <span>&rsaquo;</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 4: Resources -->
+      <div id="panel-resources" class="pwc-mega-panel">
+        <div class="container">
+          <div class="mega-section-head">
+            <span class="mega-section-title">Resources &amp; Insights</span>
+            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+          </div>
+          <div class="pwc-links-grid">
+            <a href="resources.html" class="pwc-menu-link">Ideas, Insights &amp; Perspectives <span>&rsaquo;</span></a>
+            <a href="resources.html" class="pwc-menu-link">Enterprise AI Adoption &amp; Agentic Workflows <span>&rsaquo;</span></a>
+            <a href="resources.html" class="pwc-menu-link">Modern Test Automation &amp; Release Confidence <span>&rsaquo;</span></a>
+            <a href="resources.html" class="pwc-menu-link">Search Visibility Across SEO, GEO &amp; AEO <span>&rsaquo;</span></a>
+            <a href="privacy-policy.html" class="pwc-menu-link">Privacy Policy <span>&rsaquo;</span></a>
+            <a href="terms-of-use.html" class="pwc-menu-link">Terms of Use <span>&rsaquo;</span></a>
+          </div>
+        </div>
       </div>
     </div>
   </header>
 
   <div class="mobile-drawer" aria-label="Mobile Navigation">
-    <a href="#home" class="mobile-nav-link">Home</a>
-    <a href="#what-we-do" class="mobile-nav-link">What We Do</a>
-    <a href="#who-we-are" class="mobile-nav-link">Who We Are</a>
-    <a href="#about-waydart" class="mobile-nav-link">About Waydart</a>
-    <a href="#resources" class="mobile-nav-link">Resources</a>
-    <a href="#contact-us" class="mobile-nav-link">Contact Us</a>
+    <a href="index.html" class="mobile-nav-link">Home</a>
+    <a href="what-we-do.html" class="mobile-nav-link">What We Do</a>
+    <div class="mobile-sub-list">
+      <a href="services/ai-engineering.html">AI Engineering &amp; Digital Transformation</a>
+      <a href="services/software-development-quality-engineering.html">Software Development &amp; Quality Engineering</a>
+      <a href="services/sap-enterprise-applications.html">SAP Solutions &amp; Enterprise Applications</a>
+      <a href="services/gcc-managed-services.html">GCC &amp; Managed Services</a>
+      <a href="services/digital-presence-growth-management.html">Digital Presence &amp; Growth Management</a>
+      <a href="products.html">Products</a>
+    </div>
+    <a href="who-we-are.html" class="mobile-nav-link">Who We Are</a>
+    <a href="about-waydart.html" class="mobile-nav-link">About Waydart</a>
+    <a href="industries.html" class="mobile-nav-link">Industries</a>
+    <a href="resources.html" class="mobile-nav-link">Resources</a>
+    <a href="careers.html" class="mobile-nav-link">Careers</a>
+    <a href="contact-us.html" class="mobile-nav-link">Contact Us</a>
     <div style="margin-top: 24px;">
-      <a href="#contact-us" class="btn btn-primary" style="width: 100%;">Discuss Your Project</a>
+      <a href="contact-us.html" class="btn btn-primary" style="width: 100%;">Discuss Your Project</a>
     </div>
   </div>
 
-  <!-- 02. Hero -->
-  <section class="hero" id="home" data-nav="home">
+  <!-- 02. PwC-Style Executive Hero -->
+  <section class="hero">
     <div class="container hero-inner">
-      <div class="hero-content">
+      <div>
         <div class="hero-eyebrow">Digital Engineering &amp; Enterprise Technology Partner</div>
         <h1>Technology That Moves Your Business Forward.</h1>
         <p class="hero-copy">
           We help businesses innovate, transform and grow with cutting-edge technology, expert engineering and trusted partnership.
         </p>
         <div class="hero-ctas">
-          <a href="#contact-us" class="btn btn-primary">Discuss Your Project &rarr;</a>
-          <a href="#what-we-do" class="btn btn-outline">Explore Our Services</a>
+          <a href="contact-us.html" class="btn btn-primary">Discuss Your Project &rarr;</a>
+          <a href="what-we-do.html" class="btn btn-outline-light">Explore Our Services</a>
         </div>
         <div class="hero-presence">
           <strong>Global Delivery Focus:</strong> India &bull; United States &bull; Germany &bull; France &bull; Middle East &amp; Africa
         </div>
       </div>
+
+      <aside class="hero-editorial-card" aria-label="Waydart Corporate Positioning">
+        <span class="hero-editorial-kicker">Corporate Positioning</span>
+        <h2>Engineering Possibilities. Enabling Progress.</h2>
+        <p>
+          Partnering with startups, mid-sized organisations and global enterprises to modernise technology and accelerate growth.
+        </p>
+        <a href="who-we-are.html" class="hero-editorial-link">Explore Who We Are &rarr;</a>
+      </aside>
     </div>
   </section>
 
-  <!-- 03. Business Capabilities (Full-White Kumo Center Hub + 5 Moving Orbiting Cards) -->
-  <section class="section kumo-parallax-section" id="what-we-do" data-nav="what-we-do">
+  <!-- 03. Business Capabilities -->
+  <section class="section">
     <div class="container">
-      <div class="section-header-split reveal">
+      <div class="section-header-split">
         <div>
           <span class="section-kicker">Business Capabilities</span>
           <h2 class="section-title">Your Technology Partner for What's Next</h2>
@@ -114,295 +315,66 @@
         </p>
       </div>
 
-      <div class="kumo-arc-viewport reveal">
-        <!-- 5 Continuously Sliding Curved-Arc Cards (Domain Logo + Heading) -->
-        <div class="kumo-arc-track">
-          <a href="services/ai-engineering.html" class="kumo-arc-card active" data-hub="hub-ai" data-num="01">
-            <div class="kumo-domain-logo" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <circle cx="24" cy="24" r="18" stroke="#2563EB" stroke-width="2" stroke-dasharray="4 3"/>
-                <circle cx="24" cy="24" r="7" fill="#0C1735"/>
-                <circle cx="24" cy="24" r="3" fill="#F97316"/>
-                <circle cx="24" cy="6" r="3" fill="#2563EB"/>
-                <circle cx="40" cy="33" r="3" fill="#2563EB"/>
-                <circle cx="8" cy="33" r="3" fill="#F97316"/>
-              </svg>
-            </div>
-            <h3>AI Engineering &amp; Digital Transformation</h3>
-          </a>
+      <div class="services-grid-5">
+        <article class="editorial-card">
+          <div class="card-visual"><img src="assets/images/photos/service-ai.jpg" alt="AI Engineering and Digital Transformation"></div>
+          <div class="editorial-num">01 &bull; AI &amp; Automation</div>
+          <h3>AI Engineering &amp; Digital Transformation</h3>
+          <p>Helping organisations adopt intelligent technologies, automate business processes and transform operations through Generative AI, AI agents, LLM applications and RAG solutions.</p>
+          <a href="services/ai-engineering.html" class="card-link">Explore AI Solutions &rarr;</a>
+        </article>
 
-          <a href="services/software-development-quality-engineering.html" class="kumo-arc-card" data-hub="hub-se" data-num="02">
-            <div class="kumo-domain-logo" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <rect x="6" y="10" width="36" height="28" rx="5" stroke="#0C1735" stroke-width="2.2"/>
-                <path d="M16 20L11.5 24L16 28" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M32 20L36.5 24L32 28" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M20.5 24.5L23 27L28.5 21" stroke="#F97316" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <h3>Software Development &amp; Quality Engineering</h3>
-          </a>
+        <article class="editorial-card">
+          <div class="card-visual"><img src="assets/images/photos/service-software.jpg" alt="Software Development and Quality Engineering"></div>
+          <div class="editorial-num">02 &bull; Engineering &amp; QA</div>
+          <h3>Software Development &amp; Quality Engineering</h3>
+          <p>Designing, developing and assuring high-quality custom software, web and mobile applications, SaaS products, and enterprise test automation that support business growth.</p>
+          <a href="services/software-development-quality-engineering.html" class="card-link">Explore Software Engineering &rarr;</a>
+        </article>
 
-          <a href="services/sap-enterprise-applications.html" class="kumo-arc-card" data-hub="hub-sap" data-num="03">
-            <div class="kumo-domain-logo" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <polygon points="24,6 40,15 24,24 8,15" fill="#2563EB"/>
-                <polygon points="8,18 24,27 24,42 8,33" fill="#0C1735"/>
-                <polygon points="40,18 24,27 24,42 40,33" fill="#F97316"/>
-              </svg>
-            </div>
-            <h3>SAP Solutions &amp; Enterprise Applications</h3>
-          </a>
+        <article class="editorial-card">
+          <div class="card-visual"><img src="assets/images/photos/service-sap.jpg" alt="SAP Solutions and Enterprise Applications"></div>
+          <div class="editorial-num">03 &bull; Enterprise ERP</div>
+          <h3>SAP Solutions &amp; Enterprise Applications</h3>
+          <p>Helping enterprises streamline operations and integrate business applications with SAP S/4HANA, SAP BTP, Ariba, Dynamics 365, Oracle ERP, Salesforce, Odoo and AMS.</p>
+          <a href="services/sap-enterprise-applications.html" class="card-link">Explore Enterprise Solutions &rarr;</a>
+        </article>
 
-          <a href="services/gcc-managed-services.html" class="kumo-arc-card" data-hub="hub-gcc" data-num="04">
-            <div class="kumo-domain-logo" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <circle cx="24" cy="24" r="17" stroke="#0C1735" stroke-width="2"/>
-                <ellipse cx="24" cy="24" rx="8" ry="17" stroke="#2563EB" stroke-width="1.8"/>
-                <line x1="7" y1="24" x2="41" y2="24" stroke="#2563EB" stroke-width="1.8"/>
-                <circle cx="24" cy="24" r="4" fill="#F97316"/>
-              </svg>
-            </div>
-            <h3>GCC &amp; Managed Services</h3>
-          </a>
+        <article class="editorial-card">
+          <div class="card-visual"><img src="assets/images/photos/service-gcc.jpg" alt="Waydart Global Capability Centre and Managed Services"></div>
+          <div class="editorial-num">04 &bull; Waydart Global Capability Centre</div>
+          <h3>GCC &amp; Managed Services</h3>
+          <p>Enabling businesses to build, expand and manage engineering capabilities through Global Capability Centre (GCC) setup support, dedicated engineering teams and managed operations.</p>
+          <a href="services/gcc-managed-services.html" class="card-link">Build Your Engineering Team &rarr;</a>
+        </article>
 
-          <a href="services/digital-presence-growth-management.html" class="kumo-arc-card" data-hub="hub-dp" data-num="05">
-            <div class="kumo-domain-logo" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <rect x="8" y="28" width="7" height="12" rx="2" fill="#0C1735"/>
-                <rect x="20" y="21" width="7" height="19" rx="2" fill="#2563EB"/>
-                <rect x="32" y="13" width="7" height="27" rx="2" fill="#F97316"/>
-                <path d="M10 21L22 14L36 8" stroke="#0C1735" stroke-width="2.2" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3>Digital Presence &amp; Growth Management</h3>
-          </a>
-
-          <!-- Seamless loop duplicate set -->
-          <a href="services/ai-engineering.html" class="kumo-arc-card" data-hub="hub-ai" data-num="01" aria-hidden="true" tabindex="-1">
-            <div class="kumo-domain-logo" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <circle cx="24" cy="24" r="18" stroke="#2563EB" stroke-width="2" stroke-dasharray="4 3"/>
-                <circle cx="24" cy="24" r="7" fill="#0C1735"/>
-                <circle cx="24" cy="24" r="3" fill="#F97316"/>
-                <circle cx="24" cy="6" r="3" fill="#2563EB"/>
-                <circle cx="40" cy="33" r="3" fill="#2563EB"/>
-                <circle cx="8" cy="33" r="3" fill="#F97316"/>
-              </svg>
-            </div>
-            <h3>AI Engineering &amp; Digital Transformation</h3>
-          </a>
-
-          <a href="services/software-development-quality-engineering.html" class="kumo-arc-card" data-hub="hub-se" data-num="02" aria-hidden="true" tabindex="-1">
-            <div class="kumo-domain-logo" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <rect x="6" y="10" width="36" height="28" rx="5" stroke="#0C1735" stroke-width="2.2"/>
-                <path d="M16 20L11.5 24L16 28" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M32 20L36.5 24L32 28" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M20.5 24.5L23 27L28.5 21" stroke="#F97316" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <h3>Software Development &amp; Quality Engineering</h3>
-          </a>
-
-          <a href="services/sap-enterprise-applications.html" class="kumo-arc-card" data-hub="hub-sap" data-num="03" aria-hidden="true" tabindex="-1">
-            <div class="kumo-domain-logo" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <polygon points="24,6 40,15 24,24 8,15" fill="#2563EB"/>
-                <polygon points="8,18 24,27 24,42 8,33" fill="#0C1735"/>
-                <polygon points="40,18 24,27 24,42 40,33" fill="#F97316"/>
-              </svg>
-            </div>
-            <h3>SAP Solutions &amp; Enterprise Applications</h3>
-          </a>
-
-          <a href="services/gcc-managed-services.html" class="kumo-arc-card" data-hub="hub-gcc" data-num="04" aria-hidden="true" tabindex="-1">
-            <div class="kumo-domain-logo" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <circle cx="24" cy="24" r="17" stroke="#0C1735" stroke-width="2"/>
-                <ellipse cx="24" cy="24" rx="8" ry="17" stroke="#2563EB" stroke-width="1.8"/>
-                <line x1="7" y1="24" x2="41" y2="24" stroke="#2563EB" stroke-width="1.8"/>
-                <circle cx="24" cy="24" r="4" fill="#F97316"/>
-              </svg>
-            </div>
-            <h3>GCC &amp; Managed Services</h3>
-          </a>
-
-          <a href="services/digital-presence-growth-management.html" class="kumo-arc-card" data-hub="hub-dp" data-num="05" aria-hidden="true" tabindex="-1">
-            <div class="kumo-domain-logo" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <rect x="8" y="28" width="7" height="12" rx="2" fill="#0C1735"/>
-                <rect x="20" y="21" width="7" height="19" rx="2" fill="#2563EB"/>
-                <rect x="32" y="13" width="7" height="27" rx="2" fill="#F97316"/>
-                <path d="M10 21L22 14L36 8" stroke="#0C1735" stroke-width="2.2" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3>Digital Presence &amp; Growth Management</h3>
-          </a>
-        </div>
-
-        <!-- Center Waydart Hub Card (Two-Tone Navy + White Split Design) -->
-        <div class="kumo-center-hub">
-          <div class="kumo-hub-panel active" id="hub-ai">
-            <div class="hub-top">
-              <div class="hub-top-bar">
-                <span class="hub-brand-tag">WAYDART</span>
-                <span class="hub-counter">01 / 05</span>
-              </div>
-              <div class="hub-hero-row">
-                <span class="hub-code">AI</span>
-                <span class="hub-slash" aria-hidden="true">
-                  <svg viewBox="0 0 46 44" width="44" height="42" fill="none">
-                    <polygon points="18,2 26,2 8,42 0,42" fill="#F97316"/>
-                    <polygon points="36,2 44,2 26,42 18,42" fill="#F97316"/>
-                  </svg>
-                </span>
-              </div>
-              <h3>AI Engineering &amp; Digital Transformation</h3>
-            </div>
-            <div class="hub-body">
-              <p>Adopt intelligent technologies, automate processes and transform operations through AI-driven solutions.</p>
-              <ul class="hub-checks">
-                <li>Generative AI &amp; LLM Applications</li>
-                <li>AI Agents, Agentic Workflows &amp; RAG</li>
-                <li>AI Testing &amp; Validation</li>
-              </ul>
-              <a href="services/ai-engineering.html" class="hub-cta-btn">Explore AI Solutions</a>
-            </div>
-          </div>
-
-          <div class="kumo-hub-panel" id="hub-se">
-            <div class="hub-top">
-              <div class="hub-top-bar">
-                <span class="hub-brand-tag">WAYDART</span>
-                <span class="hub-counter">02 / 05</span>
-              </div>
-              <div class="hub-hero-row">
-                <span class="hub-code">DEV</span>
-                <span class="hub-slash" aria-hidden="true">
-                  <svg viewBox="0 0 46 44" width="44" height="42" fill="none">
-                    <polygon points="18,2 26,2 8,42 0,42" fill="#F97316"/>
-                    <polygon points="36,2 44,2 26,42 18,42" fill="#F97316"/>
-                  </svg>
-                </span>
-              </div>
-              <h3>Software &amp; Quality Engineering</h3>
-            </div>
-            <div class="hub-body">
-              <p>Design, develop and assure high-quality software products and enterprise applications for business growth.</p>
-              <ul class="hub-checks">
-                <li>Custom, Web, Mobile &amp; SaaS Engineering</li>
-                <li>Functional &amp; Test Automation</li>
-                <li>Performance, Load &amp; Security Testing</li>
-              </ul>
-              <a href="services/software-development-quality-engineering.html" class="hub-cta-btn">Explore Software Engineering</a>
-            </div>
-          </div>
-
-          <div class="kumo-hub-panel" id="hub-sap">
-            <div class="hub-top">
-              <div class="hub-top-bar">
-                <span class="hub-brand-tag">WAYDART</span>
-                <span class="hub-counter">03 / 05</span>
-              </div>
-              <div class="hub-hero-row">
-                <span class="hub-code">SAP</span>
-                <span class="hub-slash" aria-hidden="true">
-                  <svg viewBox="0 0 46 44" width="44" height="42" fill="none">
-                    <polygon points="18,2 26,2 8,42 0,42" fill="#F97316"/>
-                    <polygon points="36,2 44,2 26,42 18,42" fill="#F97316"/>
-                  </svg>
-                </span>
-              </div>
-              <h3>SAP &amp; Enterprise Applications</h3>
-            </div>
-            <div class="hub-body">
-              <p>Streamline operations and integrate business applications through ERP and enterprise technology solutions.</p>
-              <ul class="hub-checks">
-                <li>SAP S/4HANA, BTP &amp; Analytics Cloud</li>
-                <li>Dynamics 365, Oracle, Salesforce &amp; Odoo</li>
-                <li>Application Management Services (AMS)</li>
-              </ul>
-              <a href="services/sap-enterprise-applications.html" class="hub-cta-btn">Explore Enterprise Solutions</a>
-            </div>
-          </div>
-
-          <div class="kumo-hub-panel" id="hub-gcc">
-            <div class="hub-top">
-              <div class="hub-top-bar">
-                <span class="hub-brand-tag">WAYDART</span>
-                <span class="hub-counter">04 / 05</span>
-              </div>
-              <div class="hub-hero-row">
-                <span class="hub-code">GCC</span>
-                <span class="hub-slash" aria-hidden="true">
-                  <svg viewBox="0 0 46 44" width="44" height="42" fill="none">
-                    <polygon points="18,2 26,2 8,42 0,42" fill="#F97316"/>
-                    <polygon points="36,2 44,2 26,42 18,42" fill="#F97316"/>
-                  </svg>
-                </span>
-              </div>
-              <h3>Waydart Engineering GCC</h3>
-            </div>
-            <div class="hub-body">
-              <p>Expand and manage your engineering capabilities through dedicated technology teams and flexible delivery.</p>
-              <ul class="hub-checks">
-                <li>Global Capability Centre Setup</li>
-                <li>Dedicated &amp; Offshore Teams</li>
-                <li>Managed Engineering Services</li>
-              </ul>
-              <a href="services/gcc-managed-services.html" class="hub-cta-btn">Build Your Engineering Team</a>
-            </div>
-          </div>
-
-          <div class="kumo-hub-panel" id="hub-dp">
-            <div class="hub-top">
-              <div class="hub-top-bar">
-                <span class="hub-brand-tag">WAYDART</span>
-                <span class="hub-counter">05 / 05</span>
-              </div>
-              <div class="hub-hero-row">
-                <span class="hub-code">GROWTH</span>
-                <span class="hub-slash" aria-hidden="true">
-                  <svg viewBox="0 0 46 44" width="44" height="42" fill="none">
-                    <polygon points="18,2 26,2 8,42 0,42" fill="#F97316"/>
-                    <polygon points="36,2 44,2 26,42 18,42" fill="#F97316"/>
-                  </svg>
-                </span>
-              </div>
-              <h3>Digital Presence &amp; Growth Management</h3>
-            </div>
-            <div class="hub-body">
-              <p>Build Your Brand. Strengthen Your Presence. Accelerate Your Growth across all digital channels.</p>
-              <ul class="hub-checks">
-                <li>Corporate Websites &amp; Landing Pages</li>
-                <li>SEO, GEO &amp; AEO Visibility</li>
-                <li>Social Media, Campaigns &amp; Dashboards</li>
-              </ul>
-              <a href="services/digital-presence-growth-management.html" class="hub-cta-btn">Grow Your Digital Presence</a>
-            </div>
-          </div>
-        </div>
+        <article class="editorial-card">
+          <div class="card-visual"><img src="assets/images/photos/service-digital.jpg" alt="Digital Presence and Growth Management"></div>
+          <div class="editorial-num">05 &bull; Digital Growth</div>
+          <h3>Digital Presence &amp; Growth Management</h3>
+          <p>Build Your Brand. Strengthen Your Presence. Accelerate Your Growth — integrated corporate websites, SEO, GEO, AEO, social media strategy, content and analytics.</p>
+          <a href="services/digital-presence-growth-management.html" class="card-link">Grow Your Digital Presence &rarr;</a>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- 04. Who We Are & About Waydart -->
-  <section class="section bg-light" id="who-we-are" data-nav="who-we-are">
+  <!-- 04. About Waydart -->
+  <section class="section bg-tint-stone">
     <div class="container split-layout">
-      <div class="reveal">
-        <span class="section-kicker">Who We Are</span>
-        <h2 class="section-title">Connecting Intelligence Across Enterprise Systems</h2>
-        <p class="section-subtitle" style="margin-bottom: 24px;">
-          Waydart Infotech Solutions (a division of Waydart Global Sourcing Private Limited) is a global Digital Engineering &amp; Enterprise Technology Partner headquartered in Coimbatore, India.
+      <div>
+        <span class="section-kicker">About Waydart</span>
+        <h2 class="section-title">Engineering Possibilities. Enabling Progress.</h2>
+        <p class="section-subtitle" style="margin-bottom: 20px;">
+          Waydart Infotech Solutions partners with businesses to engineer digital solutions, modernise enterprise technology, strengthen digital operations and accelerate business growth.
         </p>
-        <p style="color: var(--text-body); margin-bottom: 32px;">
+        <p style="color: var(--text-body); margin-bottom: 28px;">
           Serving startups, SMEs, technology product organisations and global enterprises across India, the United States, Germany, France and the Middle East and Africa (MEA), we combine engineering depth with accountable business outcomes.
         </p>
-        <a href="#contact-us" class="btn btn-blue">Discuss Your Project &rarr;</a>
+        <a href="about-waydart.html" class="btn btn-blue">Know More About Us &rarr;</a>
       </div>
 
-      <div class="about-statement-box reveal reveal-delay-1">
+      <div class="about-statement-box">
         <h3>Who We Partner With</h3>
         <ul class="about-list">
           <li>Startups, small and medium-sized businesses, mid-sized organisations and large enterprises</li>
@@ -416,43 +388,10 @@
     </div>
   </section>
 
-  <!-- About Waydart: Vision, Mission & Values -->
-  <section class="section" id="about-waydart" data-nav="about-waydart">
-    <div class="container">
-      <div class="section-header-split reveal">
-        <div>
-          <span class="section-kicker">About Waydart</span>
-          <h2 class="section-title">Engineering Possibilities. Enabling Progress.</h2>
-        </div>
-        <p class="section-subtitle">
-          Waydart Infotech Solutions partners with businesses to engineer digital solutions, modernise enterprise technology, strengthen digital operations and accelerate business growth.
-        </p>
-      </div>
-
-      <div class="grid-3">
-        <div class="editorial-card reveal">
-          <div class="editorial-num">01 / VISION</div>
-          <h3>Global Technology Partnership</h3>
-          <p>To be a trusted global Digital Engineering &amp; Enterprise Technology Partner enabling organisations to modernise, innovate and scale reliably.</p>
-        </div>
-        <div class="editorial-card reveal reveal-delay-1">
-          <div class="editorial-num">02 / MISSION</div>
-          <h3>Accountable Engineering</h3>
-          <p>Deliver high-quality AI, software, SAP, GCC and digital growth capabilities grounded in engineering rigour and measurable business value.</p>
-        </div>
-        <div class="editorial-card reveal reveal-delay-2">
-          <div class="editorial-num">03 / VALUES</div>
-          <h3>Quality, Clarity &amp; Integrity</h3>
-          <p>Maintain transparent communication, verified technical excellence and long-term customer partnership across every engagement.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- 05. What We're Good At -->
   <section class="section">
     <div class="container">
-      <div class="section-header-split reveal">
+      <div class="section-header-split">
         <div>
           <span class="section-kicker">Core Strengths</span>
           <h2 class="section-title">What We're Good At</h2>
@@ -463,23 +402,23 @@
       </div>
 
       <div class="grid-4">
-        <div class="editorial-card reveal">
-          <div class="editorial-num">01 / INNOVATION</div>
+        <div class="editorial-card">
+          <div class="editorial-num">01 / Innovation</div>
           <h3>Innovation</h3>
           <p>Applying Generative AI, agentic workflows and modern software architectures to solve real operational challenges.</p>
         </div>
-        <div class="editorial-card reveal reveal-delay-1">
-          <div class="editorial-num">02 / QUALITY</div>
+        <div class="editorial-card">
+          <div class="editorial-num">02 / Quality</div>
           <h3>Quality</h3>
           <p>Embedding automated testing, performance engineering and security validation throughout the software lifecycle.</p>
         </div>
-        <div class="editorial-card reveal reveal-delay-2">
-          <div class="editorial-num">03 / INTEGRATION</div>
+        <div class="editorial-card">
+          <div class="editorial-num">03 / Integration</div>
           <h3>Integration</h3>
           <p>Connecting SAP, ERP, cloud platforms and custom enterprise applications into cohesive digital ecosystems.</p>
         </div>
-        <div class="editorial-card reveal reveal-delay-3">
-          <div class="editorial-num">04 / SCALABILITY</div>
+        <div class="editorial-card">
+          <div class="editorial-num">04 / Scalability</div>
           <h3>Scalability</h3>
           <p>Building resilient architectures and flexible engineering teams designed to grow alongside your business.</p>
         </div>
@@ -488,9 +427,9 @@
   </section>
 
   <!-- 06. Our Approach -->
-  <section class="section bg-light">
+  <section class="section bg-tint-navy">
     <div class="container">
-      <div class="section-header-split reveal">
+      <div class="section-header-split">
         <div>
           <span class="section-kicker">Delivery Methodology</span>
           <h2 class="section-title">Our Approach</h2>
@@ -501,22 +440,22 @@
       </div>
 
       <div class="approach-grid">
-        <div class="approach-step active reveal">
+        <div class="approach-step">
           <div class="step-index">STEP 01</div>
           <h3>Understand</h3>
           <p>Understand customer requirements, operational context, business objectives and technical constraints.</p>
         </div>
-        <div class="approach-step reveal reveal-delay-1">
+        <div class="approach-step">
           <div class="step-index">STEP 02</div>
           <h3>Design</h3>
           <p>Design the solution architecture, user experience, integration pathways and quality assurance framework.</p>
         </div>
-        <div class="approach-step reveal reveal-delay-2">
+        <div class="approach-step">
           <div class="step-index">STEP 03</div>
           <h3>Engineer</h3>
           <p>Engineer, implement and validate software, enterprise platforms and AI workflows with disciplined delivery.</p>
         </div>
-        <div class="approach-step reveal reveal-delay-3">
+        <div class="approach-step">
           <div class="step-index">STEP 04</div>
           <h3>Improve</h3>
           <p>Improve through ongoing support, managed operations, analytics and continuous performance optimisation.</p>
@@ -526,22 +465,22 @@
   </section>
 
   <!-- 07. Our Products (Approved Placeholders) -->
-  <section class="section" id="products">
+  <section class="section">
     <div class="container">
-      <div class="section-header-split reveal">
+      <div class="section-header-split">
         <div>
           <span class="section-kicker">Our Products</span>
           <h2 class="section-title">Purpose-Built Digital Products for Business Needs</h2>
         </div>
         <p class="section-subtitle">
-          Introducing Waydart's dedicated digital product portfolio. Product specifications below are approved placeholders pending final product release details.
+          Introducing Waydart's dedicated digital product portfolio. Product specifications below are approved placeholders pending final release details.
         </p>
       </div>
 
       <div class="grid-2">
-        <div class="product-card reveal">
+        <div class="product-card">
           <span class="product-status-line">Approved Placeholder &bull; To Be Finalised</span>
-          <div class="product-visual-box">Product 1 Visual / Logo — To Be Provided</div>
+          <div class="product-visual-box">Product 1 Logo / Visual — To Be Provided</div>
           <h3>Product 1</h3>
           <p style="color: var(--text-body);">
             Description and feature set to be provided upon product finalisation. Designed as part of Waydart's purpose-built digital product architecture.
@@ -549,9 +488,9 @@
           <a href="products/product-1.html" class="btn btn-outline btn-sm" style="align-self: flex-start;">Learn More &rarr;</a>
         </div>
 
-        <div class="product-card reveal reveal-delay-1">
+        <div class="product-card">
           <span class="product-status-line">Approved Placeholder &bull; To Be Finalised</span>
-          <div class="product-visual-box">Product 2 Visual / Logo — To Be Provided</div>
+          <div class="product-visual-box">Product 2 Logo / Visual — To Be Provided</div>
           <h3>Product 2</h3>
           <p style="color: var(--text-body);">
             Description and feature set to be provided upon product finalisation. Built to integrate into scalable enterprise and digital workflows.
@@ -562,145 +501,93 @@
     </div>
   </section>
 
-  <!-- 08. Technology Ecosystem -->
-  <section class="section bg-light">
+  <!-- 08. Technology Ecosystem (Grouped Categories — PDF Section 6.1) -->
+  <section class="section bg-tint-blue">
     <div class="container">
-      <div class="section-header-split reveal">
+      <div class="section-header-split">
         <div>
           <span class="section-kicker">Technology Ecosystem</span>
           <h2 class="section-title">Powered by Modern Technologies</h2>
         </div>
         <p class="section-subtitle">
-          Explore the platforms, frameworks, enterprise systems and quality engineering tools across our delivery practices.
+          Platforms, frameworks, enterprise systems and quality engineering tools across our delivery practices.
         </p>
       </div>
 
-      <div class="marquee-stack reveal">
-        <div class="marquee-row" style="--marquee-speed: 32s;">
-          <div class="marquee-label">AI &amp; Automation <span>01</span></div>
-          <div class="marquee-viewport">
-            <div class="marquee-track">
-              <div class="marquee-group">
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/openai/412991" alt="Generative AI" onerror="this.style.display='none'">Generative AI</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="LLMs" onerror="this.style.display='none'">Large Language Models (LLMs)</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="RAG" onerror="this.style.display='none'">Retrieval-Augmented Generation (RAG)</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/anthropic/191919" alt="Agentic Workflows" onerror="this.style.display='none'">Agentic Workflows</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" alt="Machine Learning" onerror="this.style.display='none'">Machine Learning</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="Process Automation" onerror="this.style.display='none'">Intelligent Process Automation</span>
-                <span class="tech-item">AI Testing &amp; Validation</span>
-              </div>
-            </div>
+      <div class="tech-categories-grid">
+        <div class="tech-cat-card">
+          <h3>AI &amp; Automation</h3>
+          <div class="tech-badges">
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/openai/412991" alt="Generative AI" onerror="this.style.display='none'">Generative AI</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="LLMs" onerror="this.style.display='none'">Large Language Models (LLMs)</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="RAG" onerror="this.style.display='none'">RAG Solutions</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/anthropic/191919" alt="Agentic Workflows" onerror="this.style.display='none'">Agentic Workflows</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" alt="Machine Learning" onerror="this.style.display='none'">Machine Learning</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="Process Automation" onerror="this.style.display='none'">Intelligent Process Automation</span>
           </div>
         </div>
 
-        <div class="marquee-row reverse" style="--marquee-speed: 36s;">
-          <div class="marquee-label">Programming Languages &amp; Frameworks <span>02</span></div>
-          <div class="marquee-viewport">
-            <div class="marquee-track">
-              <div class="marquee-group">
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" alt=".NET" onerror="this.style.display='none'">.NET</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" onerror="this.style.display='none'">Java</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" onerror="this.style.display='none'">Python</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" onerror="this.style.display='none'">Node.js</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" onerror="this.style.display='none'">React</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" alt="Angular" onerror="this.style.display='none'">Angular</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" alt="Vue.js" onerror="this.style.display='none'">Vue.js</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter" onerror="this.style.display='none'">Flutter</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React Native" onerror="this.style.display='none'">React Native</span>
-              </div>
-            </div>
+        <div class="tech-cat-card">
+          <h3>Programming Languages &amp; Frameworks</h3>
+          <div class="tech-badges">
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" alt=".NET" onerror="this.style.display='none'">.NET</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" onerror="this.style.display='none'">Java</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" onerror="this.style.display='none'">Python</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" onerror="this.style.display='none'">Node.js</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" onerror="this.style.display='none'">React</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" alt="Angular" onerror="this.style.display='none'">Angular</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" alt="Vue.js" onerror="this.style.display='none'">Vue.js</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter" onerror="this.style.display='none'">Flutter</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React Native" onerror="this.style.display='none'">React Native</span>
           </div>
         </div>
 
-        <div class="marquee-row" style="--marquee-speed: 28s;">
-          <div class="marquee-label">Cloud &amp; Infrastructure <span>03</span></div>
-          <div class="marquee-viewport">
-            <div class="marquee-track">
-              <div class="marquee-group">
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Microsoft Azure" onerror="this.style.display='none'">Microsoft Azure</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" onerror="this.style.display='none'">Amazon Web Services (AWS)</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="GCP" onerror="this.style.display='none'">Google Cloud Platform (GCP)</span>
-              </div>
-            </div>
+        <div class="tech-cat-card">
+          <h3>Cloud &amp; Infrastructure</h3>
+          <div class="tech-badges">
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Azure" onerror="this.style.display='none'">Microsoft Azure</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" onerror="this.style.display='none'">Amazon Web Services (AWS)</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="GCP" onerror="this.style.display='none'">Google Cloud Platform (GCP)</span>
           </div>
         </div>
 
-        <div class="marquee-row reverse" style="--marquee-speed: 30s;">
-          <div class="marquee-label">Databases <span>04</span></div>
-          <div class="marquee-viewport">
-            <div class="marquee-track">
-              <div class="marquee-group">
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" onerror="this.style.display='none'">SQL Server</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" onerror="this.style.display='none'">PostgreSQL</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" onerror="this.style.display='none'">MySQL</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle" onerror="this.style.display='none'">Oracle</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" onerror="this.style.display='none'">MongoDB</span>
-              </div>
-            </div>
+        <div class="tech-cat-card">
+          <h3>Databases</h3>
+          <div class="tech-badges">
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" onerror="this.style.display='none'">SQL Server</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" onerror="this.style.display='none'">PostgreSQL</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" onerror="this.style.display='none'">MySQL</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle" onerror="this.style.display='none'">Oracle</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" onerror="this.style.display='none'">MongoDB</span>
           </div>
         </div>
 
-        <div class="marquee-row" style="--marquee-speed: 29s;">
-          <div class="marquee-label">DevOps <span>05</span></div>
-          <div class="marquee-viewport">
-            <div class="marquee-track">
-              <div class="marquee-group">
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="CI/CD Pipelines" onerror="this.style.display='none'">CI/CD Pipelines</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Cloud Automation" onerror="this.style.display='none'">Cloud Automation</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Release Engineering" onerror="this.style.display='none'">Release Engineering</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" alt="Environment Management" onerror="this.style.display='none'">Environment Management</span>
-              </div>
-            </div>
+        <div class="tech-cat-card">
+          <h3>DevOps &amp; Testing &amp; Quality</h3>
+          <div class="tech-badges">
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="CI/CD Pipelines" onerror="this.style.display='none'">CI/CD Pipelines</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" onerror="this.style.display='none'">Cloud Automation</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" alt="Selenium" onerror="this.style.display='none'">Selenium</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" alt="Playwright" onerror="this.style.display='none'">Playwright</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" alt="Cypress" onerror="this.style.display='none'">Cypress</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/appium/662D91" alt="Appium" onerror="this.style.display='none'">Appium</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/apachejmeter/D22128" alt="JMeter" onerror="this.style.display='none'">JMeter</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" onerror="this.style.display='none'">Postman</span>
           </div>
         </div>
 
-        <div class="marquee-row reverse" style="--marquee-speed: 34s;">
-          <div class="marquee-label">Testing &amp; Quality <span>06</span></div>
-          <div class="marquee-viewport">
-            <div class="marquee-track">
-              <div class="marquee-group">
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" alt="Selenium" onerror="this.style.display='none'">Selenium</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" alt="Playwright" onerror="this.style.display='none'">Playwright</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" alt="Cypress" onerror="this.style.display='none'">Cypress</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/appium/662D91" alt="Appium" onerror="this.style.display='none'">Appium</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/apachejmeter/D22128" alt="JMeter" onerror="this.style.display='none'">JMeter</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" onerror="this.style.display='none'">Postman</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="marquee-row" style="--marquee-speed: 38s;">
-          <div class="marquee-label">SAP &amp; Enterprise Applications <span>07</span></div>
-          <div class="marquee-viewport">
-            <div class="marquee-track">
-              <div class="marquee-group">
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/sap/0FAAFF" alt="SAP S/4HANA" onerror="this.style.display='none'">SAP S/4HANA</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/sap/0FAAFF" alt="SAP BTP" onerror="this.style.display='none'">SAP BTP</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/sap/0FAAFF" alt="SAP Ariba" onerror="this.style.display='none'">SAP Ariba</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/sap/0FAAFF" alt="SAP Analytics Cloud" onerror="this.style.display='none'">SAP Analytics Cloud</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/dynamics365/002050" alt="Microsoft Dynamics 365" onerror="this.style.display='none'">Microsoft Dynamics 365</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle ERP" onerror="this.style.display='none'">Oracle ERP &amp; NetSuite</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/salesforce/salesforce-original.svg" alt="Salesforce" onerror="this.style.display='none'">Salesforce</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/odoo/714B67" alt="Odoo ERP" onerror="this.style.display='none'">Odoo ERP</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="marquee-row reverse" style="--marquee-speed: 35s;">
-          <div class="marquee-label">Digital Marketing &amp; Analytics <span>08</span></div>
-          <div class="marquee-viewport">
-            <div class="marquee-track">
-              <div class="marquee-group">
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/google/4285F4" alt="SEO" onerror="this.style.display='none'">Search Engine Optimisation (SEO)</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="GEO" onerror="this.style.display='none'">Generative Engine Optimisation (GEO)</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/perplexity/1FB8CD" alt="AEO" onerror="this.style.display='none'">Answer Engine Optimisation (AEO)</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/googleanalytics/E37400" alt="Google Analytics" onerror="this.style.display='none'">Google Analytics &amp; Search Console</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/googleads/4285F4" alt="Paid Campaigns" onerror="this.style.display='none'">Paid Campaign Management</span>
-                <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/looker/4285F4" alt="Dashboards" onerror="this.style.display='none'">Digital Performance Dashboards</span>
-              </div>
-            </div>
+        <div class="tech-cat-card">
+          <h3>SAP, Enterprise &amp; Digital Analytics</h3>
+          <div class="tech-badges">
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/sap/0FAAFF" alt="SAP S/4HANA" onerror="this.style.display='none'">SAP S/4HANA</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/sap/0FAAFF" alt="SAP BTP" onerror="this.style.display='none'">SAP BTP</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/sap/0FAAFF" alt="SAP Ariba" onerror="this.style.display='none'">SAP Ariba</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/sap/0FAAFF" alt="SAP Analytics Cloud" onerror="this.style.display='none'">SAP Analytics Cloud</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/dynamics365/002050" alt="Dynamics 365" onerror="this.style.display='none'">Microsoft Dynamics 365</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle ERP" onerror="this.style.display='none'">Oracle ERP &amp; NetSuite</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/salesforce/salesforce-original.svg" alt="Salesforce" onerror="this.style.display='none'">Salesforce</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/odoo/714B67" alt="Odoo ERP" onerror="this.style.display='none'">Odoo ERP</span>
+            <span class="tech-item"><img class="tech-logo" src="https://cdn.simpleicons.org/googleanalytics/E37400" alt="SEO GEO AEO" onerror="this.style.display='none'">SEO / GEO / AEO</span>
           </div>
         </div>
       </div>
@@ -710,7 +597,7 @@
   <!-- 09. Why Choose Waydart? -->
   <section class="section">
     <div class="container">
-      <div class="section-header-split reveal">
+      <div class="section-header-split">
         <div>
           <span class="section-kicker">Enterprise Advantage</span>
           <h2 class="section-title">Why Choose Waydart?</h2>
@@ -721,32 +608,32 @@
       </div>
 
       <div class="grid-3">
-        <div class="editorial-card reveal">
+        <div class="editorial-card">
           <div class="editorial-num">01</div>
           <h3>Engineering-Led Approach</h3>
           <p>Solutions architected by practicing engineers focused on maintainability, performance and clean technical execution.</p>
         </div>
-        <div class="editorial-card reveal reveal-delay-1">
+        <div class="editorial-card">
           <div class="editorial-num">02</div>
           <h3>Enterprise Technology Expertise</h3>
           <p>Cross-domain capability spanning AI engineering, custom software, quality engineering, SAP and ERP ecosystems.</p>
         </div>
-        <div class="editorial-card reveal reveal-delay-2">
+        <div class="editorial-card">
           <div class="editorial-num">03</div>
           <h3>Flexible Engagement Models</h3>
-          <p>Engage individual capabilities, dedicated Waydart Engineering GCC teams, or end-to-end managed services.</p>
+          <p>Engage individual capabilities, dedicated Waydart Global Capability Centre teams, or end-to-end managed services.</p>
         </div>
-        <div class="editorial-card reveal">
+        <div class="editorial-card">
           <div class="editorial-num">04</div>
           <h3>Quality-Focused Delivery</h3>
           <p>Structured testing, validation and governance integrated into every stage of software and enterprise delivery.</p>
         </div>
-        <div class="editorial-card reveal reveal-delay-1">
+        <div class="editorial-card">
           <div class="editorial-num">05</div>
           <h3>Customer-Oriented Solutions</h3>
           <p>Business-outcome-focused execution tailored to your operational workflows, priorities and growth roadmap.</p>
         </div>
-        <div class="editorial-card reveal reveal-delay-2">
+        <div class="editorial-card">
           <div class="editorial-num">06</div>
           <h3>Global Delivery Capability</h3>
           <p>Structured to collaborate seamlessly with businesses across India, the United States, Germany, France and MEA.</p>
@@ -756,9 +643,9 @@
   </section>
 
   <!-- 10. Insights & Resources -->
-  <section class="section bg-light" id="resources" data-nav="resources">
+  <section class="section bg-tint-orange">
     <div class="container">
-      <div class="section-header-split reveal">
+      <div class="section-header-split">
         <div>
           <span class="section-kicker">Insights &amp; Resources</span>
           <h2 class="section-title">Ideas, Insights &amp; Perspectives</h2>
@@ -769,112 +656,52 @@
       </div>
 
       <div class="grid-3">
-        <article class="editorial-card reveal">
-          <div class="editorial-num">AI ENGINEERING</div>
+        <article class="editorial-card">
+          <div class="card-visual"><img src="assets/images/photos/insight-ai.jpg" alt="Enterprise AI Adoption and Agentic Workflows"></div>
+          <div class="editorial-num">AI Engineering</div>
           <h3>Enterprise AI Adoption &amp; Agentic Workflows</h3>
           <p>Practical considerations for integrating Generative AI, RAG architectures and AI validation into enterprise operations.</p>
-          <a href="#contact-us" class="card-link" style="margin-top: 20px;">Discuss AI Strategy &rarr;</a>
+          <a href="resources.html" class="card-link">Explore Resources &rarr;</a>
         </article>
-        <article class="editorial-card reveal reveal-delay-1">
-          <div class="editorial-num">QUALITY ENGINEERING</div>
+        <article class="editorial-card">
+          <div class="card-visual"><img src="assets/images/photos/insight-qa.jpg" alt="Modern Test Automation and Release Confidence"></div>
+          <div class="editorial-num">Quality Engineering</div>
           <h3>Modern Test Automation &amp; Release Confidence</h3>
           <p>Aligning functional, performance and security testing frameworks across web, mobile and SaaS platforms.</p>
-          <a href="#contact-us" class="card-link" style="margin-top: 20px;">Discuss Quality Engineering &rarr;</a>
+          <a href="resources.html" class="card-link">Explore Resources &rarr;</a>
         </article>
-        <article class="editorial-card reveal reveal-delay-2">
-          <div class="editorial-num">DIGITAL GROWTH</div>
+        <article class="editorial-card">
+          <div class="card-visual"><img src="assets/images/photos/insight-growth.jpg" alt="Search Visibility Across SEO, GEO and AEO"></div>
+          <div class="editorial-num">Digital Growth</div>
           <h3>Search Visibility Across SEO, GEO &amp; AEO</h3>
           <p>Structuring corporate digital presence for traditional search engines, generative discovery and answer engines.</p>
-          <a href="#contact-us" class="card-link" style="margin-top: 20px;">Discuss Digital Growth &rarr;</a>
+          <a href="resources.html" class="card-link">Explore Resources &rarr;</a>
         </article>
+      </div>
+
+      <div class="industries-strip">
+        <div class="industries-tags">
+          <span class="industry-tag">Technology &amp; SaaS</span>
+          <span class="industry-tag">Manufacturing &amp; Supply Chain</span>
+          <span class="industry-tag">Enterprise ERP</span>
+          <span class="industry-tag">Startups &amp; Mid-Market</span>
+        </div>
+        <a href="industries.html" class="card-link">Explore Industry Capabilities &rarr;</a>
       </div>
     </div>
   </section>
 
-  <!-- 11. Contact Us & Final CTA -->
-  <section class="section" id="contact-us" data-nav="contact-us">
+  <!-- 11. Final CTA -->
+  <section class="section">
     <div class="container">
-      <div class="section-header-split reveal">
+      <div class="cta-banner">
         <div>
-          <span class="section-kicker">Contact Us</span>
-          <h2 class="section-title">Let's Build What's Next.</h2>
+          <h2>Let's Build What's Next.</h2>
+          <p>
+            Connect with Waydart to discuss business challenges, technology requirements and digital growth opportunities.
+          </p>
         </div>
-        <p class="section-subtitle">
-          Connect with Waydart to discuss business challenges, technology requirements and digital growth opportunities.
-        </p>
-      </div>
-
-      <div class="split-layout">
-        <div class="reveal">
-          <div class="about-statement-box">
-            <h3>Direct Business Channels</h3>
-            <ul class="about-list">
-              <li><strong>Email:</strong> <a href="mailto:sales@waydarttech.com">sales@waydarttech.com</a></li>
-              <li><strong>Phone:</strong> <a href="tel:+919080346036">+91 90803 46036</a></li>
-              <li><strong>Website:</strong> <a href="https://www.waydarttech.com" target="_blank" rel="noopener">www.waydarttech.com</a></li>
-              <li><strong>Registered Office:</strong> #10, Subash Nagar, Ganapathy, Coimbatore – 641006, Tamil Nadu, India</li>
-              <li><strong>Global Focus:</strong> India, United States, Germany, France, Middle East &amp; Africa (MEA)</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="form-card reveal reveal-delay-1">
-          <form id="waydart-contact-form" novalidate>
-            <div class="form-grid">
-              <div class="form-group">
-                <label for="fullName">Full Name *</label>
-                <input type="text" id="fullName" name="fullName" class="form-control" required placeholder="Enter your full name">
-              </div>
-              <div class="form-group">
-                <label for="businessEmail">Business Email *</label>
-                <input type="email" id="businessEmail" name="businessEmail" class="form-control" required placeholder="name@company.com">
-              </div>
-              <div class="form-group">
-                <label for="companyName">Company Name</label>
-                <input type="text" id="companyName" name="companyName" class="form-control" placeholder="Your organisation">
-              </div>
-              <div class="form-group">
-                <label for="country">Country</label>
-                <select id="country" name="country" class="form-control">
-                  <option value="">Select country</option>
-                  <option value="India">India</option>
-                  <option value="United States">United States</option>
-                  <option value="Germany">Germany</option>
-                  <option value="France">France</option>
-                  <option value="Middle East & Africa (MEA)">Middle East &amp; Africa (MEA)</option>
-                  <option value="United Kingdom">United Kingdom</option>
-                  <option value="Other">Other</option>
-                </select>
-              </div>
-              <div class="form-group full">
-                <label for="service">Service Interested In</label>
-                <select id="service" name="service" class="form-control">
-                  <option value="AI Engineering & Digital Transformation">AI Engineering &amp; Digital Transformation</option>
-                  <option value="Software Development & Quality Engineering">Software Development &amp; Quality Engineering</option>
-                  <option value="SAP Solutions & Enterprise Applications">SAP Solutions &amp; Enterprise Applications</option>
-                  <option value="GCC & Managed Services">GCC &amp; Managed Services</option>
-                  <option value="Digital Presence & Growth Management">Digital Presence &amp; Growth Management</option>
-                  <option value="Products">Products</option>
-                  <option value="Other Enquiries">Other Enquiries</option>
-                </select>
-              </div>
-              <div class="form-group full">
-                <label for="requirements">Project Requirements</label>
-                <textarea id="requirements" name="requirements" class="form-control" placeholder="Share your project scope, goals or timeline"></textarea>
-              </div>
-              <div class="form-group full">
-                <label class="form-consent">
-                  <input type="checkbox" name="consent" required>
-                  <span>I agree to the <a href="privacy-policy.html">Privacy Policy</a> and consent to Waydart Infotech Solutions responding to my enquiry.</span>
-                </label>
-              </div>
-              <div class="form-group full">
-                <button type="submit" class="btn btn-primary" style="width: 100%;">Talk to Our Experts &rarr;</button>
-              </div>
-            </div>
-            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
-          </form>
-        </div>
+        <a href="contact-us.html" class="btn btn-primary">Talk to Our Experts &rarr;</a>
       </div>
     </div>
   </section>
@@ -895,40 +722,40 @@
         <div class="footer-col">
           <h4>Company</h4>
           <ul>
-            <li><a href="#who-we-are">Who We Are</a></li>
-            <li><a href="#about-waydart">About Waydart</a></li>
+            <li><a href="who-we-are.html">Who We Are</a></li>
+            <li><a href="about-waydart.html">About Waydart</a></li>
             <li><a href="industries.html">Industries</a></li>
             <li><a href="careers.html">Careers</a></li>
-            <li><a href="#contact-us">Contact Us</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
-            <li><a href="#what-we-do" data-select-hub="hub-ai">AI Engineering &amp; Digital Transformation</a></li>
-            <li><a href="#what-we-do" data-select-hub="hub-se">Software Development &amp; Quality Engineering</a></li>
-            <li><a href="#what-we-do" data-select-hub="hub-sap">SAP Solutions &amp; Enterprise Applications</a></li>
-            <li><a href="#what-we-do" data-select-hub="hub-gcc">GCC &amp; Managed Services</a></li>
-            <li><a href="#what-we-do" data-select-hub="hub-dp">Digital Presence &amp; Growth Management</a></li>
+            <li><a href="services/ai-engineering.html">AI Engineering &amp; Digital Transformation</a></li>
+            <li><a href="services/software-development-quality-engineering.html">Software Development &amp; Quality Engineering</a></li>
+            <li><a href="services/sap-enterprise-applications.html">SAP Solutions &amp; Enterprise Applications</a></li>
+            <li><a href="services/gcc-managed-services.html">GCC &amp; Managed Services</a></li>
+            <li><a href="services/digital-presence-growth-management.html">Digital Presence &amp; Growth Management</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Products</h4>
           <ul>
-            <li><a href="#products">Product 1</a></li>
-            <li><a href="#products">Product 2</a></li>
-            <li><a href="#products">Explore Products</a></li>
+            <li><a href="products/product-1.html">Product 1</a></li>
+            <li><a href="products/product-2.html">Product 2</a></li>
+            <li><a href="products.html">Explore Products</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Resources</h4>
           <ul>
-            <li><a href="#resources">Insights</a></li>
-            <li><a href="#resources">Blogs</a></li>
-            <li><a href="#resources">Technology Updates</a></li>
+            <li><a href="resources.html">Insights</a></li>
+            <li><a href="resources.html">Blogs</a></li>
+            <li><a href="resources.html">Technology Updates</a></li>
           </ul>
         </div>
 

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" role="img" aria-label="Digital Presence and Growth Management">
+  <rect width="400" height="180" fill="#F8FAFC"/>
+  <!-- Browser & Analytics Dashboard Card -->
+  <rect x="44" y="24" width="312" height="132" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="44" y1="50" x2="356" y2="50" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="62" cy="37" r="3.5" fill="#0C1735"/><circle cx="74" cy="37" r="3.5" fill="#2563EB"/><circle cx="86" cy="37" r="3.5" fill="#F97316"/>
+  <!-- Growth Trajectory Bars -->
+  <rect x="74" y="110" width="24" height="28" rx="3" fill="#CBD5E1"/>
+  <rect x="114" y="96" width="24" height="42" rx="3" fill="#0C1735"/>
+  <rect x="154" y="82" width="24" height="56" rx="3" fill="#2563EB"/>
+  <rect x="194" y="68" width="24" height="70" rx="3" fill="#F97316"/>
+  <path d="M84 96 L126 84 L166 70 L206 56" fill="none" stroke="#0C1735" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Channel Reach Panel -->
+  <rect x="242" y="68" width="90" height="70" rx="6" fill="#0C1735"/>
+  <rect x="256" y="84" width="48" height="6" rx="3" fill="#60A5FA"/>
+  <rect x="256" y="98" width="62" height="6" rx="3" fill="#F97316"/>
+  <rect x="256" y="112" width="38" height="6" rx="3" fill="rgba(255,255,255,0.4)"/>
+</svg>
