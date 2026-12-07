@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" role="img" aria-label="Waydart Global Delivery Network">
+  <defs>
+    <!-- Soft 3D Sphere Shading -->
+    <radialGradient id="sphereBg" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F1F5F9"/>
+      <stop offset="88%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </radialGradient>
+
+    <!-- Continent Halftone Dot Pattern -->
+    <pattern id="dotGrid" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.45" fill="#2563EB"/>
+    </pattern>
+
+    <!-- Subtle Rim Shadow -->
+    <radialGradient id="sphereShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="60%" stop-color="rgba(12, 23, 53, 0.08)"/>
+      <stop offset="100%" stop-color="rgba(12, 23, 53, 0)"/>
+    </radialGradient>
+
+    <!-- Orange Hub Glow -->
+    <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(249, 115, 22, 0.55)"/>
+      <stop offset="100%" stop-color="rgba(249, 115, 22, 0)"/>
+    </radialGradient>
+
+    <clipPath id="globeClip">
+      <circle cx="280" cy="272" r="196"/>
+    </clipPath>
+  </defs>
+
+  <!-- Soft Ground Shadow -->
+  <ellipse cx="280" cy="488" rx="145" ry="18" fill="url(#sphereShadow)"/>
+
+  <!-- Base Sphere -->
+  <circle cx="280" cy="272" r="196" fill="url(#sphereBg)" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Latitude & Longitude Graticule -->
+  <g clip-path="url(#globeClip)" fill="none" stroke="rgba(37, 99, 235, 0.12)" stroke-width="1">
+    <ellipse cx="280" cy="272" rx="196" ry="52"/>
+    <ellipse cx="280" cy="272" rx="196" ry="118"/>
+    <ellipse cx="280" cy="272" rx="68" ry="196"/>
+    <ellipse cx="280" cy="272" rx="138" ry="196"/>
+    <line x1="84" y1="272" x2="476" y2="272"/>
+    <line x1="280" y1="76" x2="280" y2="468"/>
+  </g>
+
+  <!-- World Continents Rendered in Clean Blue Dotted Matrix -->
+  <g clip-path="url(#globeClip)">
+    <!-- North America -->
+    <path d="M98,142 C116,125 148,118 176,130 C192,138 205,155 196,174 C188,190 170,198 162,216 C156,229 144,236 130,228 C115,219 102,204 94,184 C88,168 88,152 98,142 Z" fill="url(#dotGrid)" opacity="0.88"/>
+    <!-- South America -->
+    <path d="M164,252 C182,248 204,262 214,284 C224,306 218,338 202,364 C192,380 176,392 168,376 C160,360 156,334 152,308 C148,284 150,256 164,252 Z" fill="url(#dotGrid)" opacity="0.88"/>
+    <!-- Europe -->
+    <path d="M258,128 C278,118 312,118 332,134 C342,144 338,162 322,170 C306,178 278,182 262,172 C248,164 246,136 258,128 Z" fill="url(#dotGrid)" opacity="0.92"/>
+    <!-- Africa -->
+    <path d="M256,196 C278,186 312,190 330,210 C346,228 352,256 340,284 C328,314 316,348 296,356 C278,364 268,334 262,304 C256,274 240,248 242,222 C244,208 248,200 256,196 Z" fill="url(#dotGrid)" opacity="0.9"/>
+    <!-- Middle East & Asia / India -->
+    <path d="M336,138 C368,124 416,132 444,158 C466,178 468,214 448,236 C430,254 406,258 388,274 C374,288 364,274 358,256 C352,242 338,236 332,218 C326,198 322,150 336,138 Z" fill="url(#dotGrid)" opacity="0.92"/>
+    <!-- Australia -->
+    <path d="M402,320 C424,312 448,322 454,342 C458,360 442,378 420,376 C400,374 388,354 392,336 C394,328 396,322 402,320 Z" fill="url(#dotGrid)" opacity="0.88"/>
+  </g>
+
+  <!-- Subtle Inner Highlight Rim -->
+  <circle cx="280" cy="272" r="195" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="2"/>
+
+  <!-- Graceful Orbital Connection Arcs -->
+  <g fill="none" stroke="#2563EB" stroke-linecap="round">
+    <ellipse cx="280" cy="272" rx="238" ry="86" transform="rotate(-18 280 272)" stroke-width="1.4" stroke-opacity="0.28"/>
+    <ellipse cx="280" cy="272" rx="224" ry="74" transform="rotate(20 280 272)" stroke-width="1.2" stroke-opacity="0.22" stroke-dasharray="5 5"/>
+  </g>
+</svg>
