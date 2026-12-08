@@ -718,6 +718,12 @@ img, svg {
   text-align: left;
   font-family: var(--font-sans);
   cursor: pointer;
+  outline: none;
+}
+
+.mobile-acc-btn:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: -2px;
 }
 
 .mobile-acc-chevron {
@@ -736,7 +742,7 @@ img, svg {
 
 .mobile-sub-list {
   display: none;
-  padding: 8px 0 14px 14px;
+  padding: 8px 12px 14px 14px;
   border-bottom: 1px solid var(--border);
   background: #F8FAFC;
   border-radius: 0 0 var(--radius-sm) var(--radius-sm);
@@ -748,19 +754,20 @@ img, svg {
 
 .mobile-sub-label {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--text-muted);
+  color: var(--orange);
   margin: 10px 0 4px;
 }
 
 .mobile-sub-list a {
   display: block;
   padding: 9px 10px 9px 0;
-  font-size: 0.9rem;
-  color: var(--text-body);
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--navy-deep);
 }
 
 .mobile-sub-list a:hover {
