@@ -8,9 +8,9 @@
   --navy: #0C1735;
   --navy-deep: #070E23;
   --navy-soft: #13224A;
-  --blue: #2563EB;
-  --blue-hover: #1D4ED8;
-  --blue-tint: rgba(37, 99, 235, 0.08);
+  --blue: #0C1735;
+  --blue-hover: #EA580C;
+  --blue-tint: rgba(249, 115, 22, 0.08);
   --orange: #F97316;
   --orange-hover: #EA580C;
   --orange-tint: rgba(249, 115, 22, 0.1);
@@ -880,7 +880,7 @@ img, svg {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  color: var(--blue);
+  color: var(--navy);
   margin-bottom: 16px;
 }
 
@@ -986,12 +986,12 @@ img, svg {
 .v-strip-link {
   font-size: 0.82rem;
   font-weight: 700;
-  color: var(--blue);
+  color: var(--orange);
   transition: color 0.2s ease, transform 0.2s ease;
 }
 
 .v-strip-card:hover .v-strip-link {
-  color: var(--orange);
+  color: var(--navy);
   transform: translateX(3px);
 }
 
@@ -1542,7 +1542,7 @@ img, svg {
   gap: 6px;
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--blue);
+  color: var(--orange);
   margin-top: auto;
   transition: color 0.25s ease, gap 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -1654,7 +1654,7 @@ img, svg {
   font-family: var(--font-display);
   font-size: 0.82rem;
   font-weight: 700;
-  color: var(--blue);
+  color: var(--orange);
   margin-bottom: 16px;
   transition: color 0.25s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
