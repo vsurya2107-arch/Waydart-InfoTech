@@ -209,7 +209,14 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.appendChild(mobileDrawer);
   }
   mobileDrawer.innerHTML = `
-    <a href="${base}index.html" class="mobile-nav-link">Home</a>
+    <div class="mobile-drawer-head">
+      <a href="${base}index.html" class="brand-logo" aria-label="Waydart Infotech Solutions Home">
+        <img src="${base}assets/images/logo-light.svg" alt="Waydart - Connecting Intelligence">
+      </a>
+      <button type="button" class="mobile-drawer-close" aria-label="Close Menu">&times;</button>
+    </div>
+    <div class="mobile-drawer-body">
+      <a href="${base}index.html" class="mobile-nav-link">Home</a>
 
     <div class="mobile-acc-group">
       <button type="button" class="mobile-nav-link mobile-acc-btn" aria-expanded="false">
@@ -270,6 +277,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <div style="padding-top: 20px;">
       <a href="${base}contact-us.html" class="btn btn-primary" style="width: 100%; justify-content: center;">Discuss Your Project &rarr;</a>
     </div>
+    </div>
   `;
 
   const mobileToggle = document.querySelector('.mobile-toggle');
@@ -279,6 +287,9 @@ document.addEventListener('DOMContentLoaded', () => {
       mobileToggle.setAttribute('aria-expanded', 'false');
       document.body.style.overflow = '';
     };
+
+    const closeBtn = mobileDrawer.querySelector('.mobile-drawer-close');
+    if (closeBtn) closeBtn.addEventListener('click', closeMobileDrawer);
 
     mobileToggle.addEventListener('click', () => {
       const isOpen = mobileDrawer.classList.toggle('open');

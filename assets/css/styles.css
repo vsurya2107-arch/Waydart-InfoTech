@@ -656,12 +656,47 @@ img, svg {
 .mobile-drawer {
   display: none;
   position: fixed;
-  inset: 84px 0 0 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   background: #FFFFFF;
-  z-index: 998;
-  padding: 20px 24px 36px;
+  z-index: 2000;
   overflow-y: auto;
-  border-top: 2px solid var(--navy);
+}
+
+.mobile-drawer-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 74px;
+  padding: 0 20px;
+  background: #FFFFFF;
+  border-bottom: 2px solid var(--navy);
+}
+
+.mobile-drawer-head .brand-logo img {
+  height: 46px;
+}
+
+.mobile-drawer-close {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+.mobile-drawer-body {
+  padding: 12px 20px 40px;
 }
 
 .mobile-drawer.open {
@@ -2068,10 +2103,6 @@ textarea.form-control {
 
   .brand-logo img {
     height: 46px;
-  }
-
-  .mobile-drawer {
-    inset: 74px 0 0 0;
   }
 
   .section {
