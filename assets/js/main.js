@@ -200,14 +200,117 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Mobile navigation drawer
+  // Ensure consistent Mobile Navigation Drawer with interactive dropdowns on ALL 18 pages
+  let mobileDrawer = document.querySelector('.mobile-drawer');
+  if (!mobileDrawer) {
+    mobileDrawer = document.createElement('div');
+    mobileDrawer.className = 'mobile-drawer';
+    mobileDrawer.setAttribute('aria-label', 'Mobile Navigation');
+    document.body.appendChild(mobileDrawer);
+  }
+  mobileDrawer.innerHTML = `
+    <a href="${base}index.html" class="mobile-nav-link">Home</a>
+
+    <div class="mobile-acc-group">
+      <button type="button" class="mobile-nav-link mobile-acc-btn" aria-expanded="false">
+        <span>What We Do</span><span class="mobile-acc-chevron">&#9662;</span>
+      </button>
+      <div class="mobile-sub-list">
+        <span class="mobile-sub-label">Services &amp; Verticals</span>
+        <a href="${base}services/ai-engineering.html">AI Engineering &amp; Digital Transformation</a>
+        <a href="${base}services/software-development-quality-engineering.html">Software Development &amp; Quality Engineering</a>
+        <a href="${base}services/sap-enterprise-applications.html">SAP Solutions &amp; Enterprise Applications</a>
+        <a href="${base}services/gcc-managed-services.html">GCC &amp; Managed Services (Waydart GCC)</a>
+        <a href="${base}services/digital-presence-growth-management.html">Digital Presence &amp; Growth Management</a>
+        <a href="${base}what-we-do.html">View All Business Verticals</a>
+        <span class="mobile-sub-label">Products</span>
+        <a href="${base}products/product-1.html">Product 1 (Upcoming Release)</a>
+        <a href="${base}products/product-2.html">Product 2 (Upcoming Release)</a>
+        <a href="${base}products.html">Explore Digital Products</a>
+      </div>
+    </div>
+
+    <div class="mobile-acc-group">
+      <button type="button" class="mobile-nav-link mobile-acc-btn" aria-expanded="false">
+        <span>Who We Are</span><span class="mobile-acc-chevron">&#9662;</span>
+      </button>
+      <div class="mobile-sub-list">
+        <a href="${base}who-we-are.html">Company Profile &amp; Identity</a>
+        <a href="${base}industries.html">Industries &amp; Use Cases</a>
+        <a href="${base}careers.html">Careers at Waydart</a>
+        <a href="${base}contact-us.html">Contact Our Team</a>
+      </div>
+    </div>
+
+    <div class="mobile-acc-group">
+      <button type="button" class="mobile-nav-link mobile-acc-btn" aria-expanded="false">
+        <span>About Waydart</span><span class="mobile-acc-chevron">&#9662;</span>
+      </button>
+      <div class="mobile-sub-list">
+        <a href="${base}about-waydart.html">Engineering Possibilities. Enabling Progress.</a>
+        <a href="${base}about-waydart.html">Vision, Mission &amp; Core Values</a>
+        <a href="${base}what-we-do.html">Five Business Verticals Overview</a>
+        <a href="${base}products.html">Digital Product Portfolio</a>
+        <a href="${base}services/gcc-managed-services.html">Waydart Global Capability Centre</a>
+      </div>
+    </div>
+
+    <div class="mobile-acc-group">
+      <button type="button" class="mobile-nav-link mobile-acc-btn" aria-expanded="false">
+        <span>Resources</span><span class="mobile-acc-chevron">&#9662;</span>
+      </button>
+      <div class="mobile-sub-list">
+        <a href="${base}resources.html">Ideas, Insights &amp; Perspectives</a>
+        <a href="${base}privacy-policy.html">Privacy Policy</a>
+        <a href="${base}terms-of-use.html">Terms of Use</a>
+      </div>
+    </div>
+
+    <a href="${base}contact-us.html" class="mobile-nav-link">Contact Us</a>
+    <div style="padding-top: 20px;">
+      <a href="${base}contact-us.html" class="btn btn-primary" style="width: 100%; justify-content: center;">Discuss Your Project &rarr;</a>
+    </div>
+  `;
+
   const mobileToggle = document.querySelector('.mobile-toggle');
-  const mobileDrawer = document.querySelector('.mobile-drawer');
   if (mobileToggle && mobileDrawer) {
+    const closeMobileDrawer = () => {
+      mobileDrawer.classList.remove('open');
+      mobileToggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    };
+
     mobileToggle.addEventListener('click', () => {
       const isOpen = mobileDrawer.classList.toggle('open');
       mobileToggle.setAttribute('aria-expanded', String(isOpen));
       document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+
+    // Interactive accordion dropdowns inside mobile drawer
+    mobileDrawer.querySelectorAll('.mobile-acc-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const group = btn.closest('.mobile-acc-group');
+        const wasOpen = group.classList.contains('open');
+        mobileDrawer.querySelectorAll('.mobile-acc-group').forEach((g) => {
+          g.classList.remove('open');
+          const b = g.querySelector('.mobile-acc-btn');
+          if (b) b.setAttribute('aria-expanded', 'false');
+        });
+        if (!wasOpen) {
+          group.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    mobileDrawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', closeMobileDrawer);
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 860 && mobileDrawer.classList.contains('open')) {
+        closeMobileDrawer();
+      }
     });
   }
 
