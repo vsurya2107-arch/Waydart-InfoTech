@@ -8,9 +8,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const path = window.location.pathname.toLowerCase();
   const isHome = path.endsWith('/index.html') || path.endsWith('/') || !path.includes('.html');
   const isServices = path.includes('/services/') || path.includes('what-we-do.html') || path.includes('products');
-  const isWho = path.includes('who-we-are.html') || path.includes('industries.html') || path.includes('careers.html');
-  const isAbout = path.includes('about-waydart.html');
-  const isResources = path.includes('resources.html');
+  const isWho = path.includes('who-we-are.html') || path.includes('industries.html') || path.includes('careers.html') || path.includes('target-audience.html') || path.includes('global-delivery.html');
+  const isAbout = path.includes('about-waydart.html') || path.includes('vision-mission.html');
+  const isResources = path.includes('resources.html') || path.includes('/resources/');
   const isContact = path.includes('contact-us.html');
 
   // Inject consistent PwC-style Multi-Tab Header & Mega-Drawer on every page
@@ -60,27 +60,115 @@ document.addEventListener('DOMContentLoaded', () => {
 
     <div id="what-we-do-drawer" class="mega-drawer" role="region" aria-label="Waydart Navigation Menu">
       <div id="panel-what-we-do" class="pwc-mega-panel active">
-        <div class="container">
-          <div class="mega-section-head">
-            <span class="mega-section-title">Services &amp; Business Verticals</span>
-            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
-          </div>
-          <div class="pwc-links-grid">
-            <a href="${base}services/ai-engineering.html" class="pwc-menu-link">AI Engineering &amp; Digital Transformation ${extIcon}</a>
-            <a href="${base}services/software-development-quality-engineering.html" class="pwc-menu-link">Software Development &amp; Quality Engineering ${extIcon}</a>
-            <a href="${base}services/sap-enterprise-applications.html" class="pwc-menu-link">SAP Solutions &amp; Enterprise Applications ${extIcon}</a>
-            <a href="${base}services/gcc-managed-services.html" class="pwc-menu-link">GCC &amp; Managed Services (Waydart GCC) ${extIcon}</a>
-            <a href="${base}services/digital-presence-growth-management.html" class="pwc-menu-link">Digital Presence &amp; Growth Management ${extIcon}</a>
-            <a href="${base}what-we-do.html" class="pwc-menu-link">View All Business Verticals ${extIcon}</a>
+        <div class="container mega-drawer-grid">
+          <div>
+            <div class="mega-section-head">
+              <span class="mega-section-title">Enterprise Services &amp; Capabilities</span>
+              <a href="${base}what-we-do.html" class="mega-disciplines-pill">5 Business Verticals &rarr;</a>
+            </div>
+            <div class="mega-services-list">
+              <a href="${base}services/ai-engineering.html" class="mega-service-card">
+                <div class="mega-service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                    <circle cx="12" cy="12" r="7.5" stroke="#F97316" stroke-width="1.75" stroke-dasharray="3 2.5"/>
+                    <circle cx="12" cy="12" r="2.8" fill="#0C1735"/>
+                    <circle cx="12" cy="4.5" r="1.6" fill="#F97316"/>
+                  </svg>
+                </div>
+                <div class="mega-service-text">
+                  <strong>AI Engineering &amp; Digital Transformation</strong>
+                  <span>Generative AI, AI agents, agentic workflows, LLM applications and RAG solutions.</span>
+                </div>
+                ${extIcon}
+              </a>
+
+              <a href="${base}services/software-development-quality-engineering.html" class="mega-service-card">
+                <div class="mega-service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#F97316" stroke-width="1.75"/>
+                    <path d="M8.5 10L6 12L8.5 14" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M15.5 10L18 12L15.5 14" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="mega-service-text">
+                  <strong>Software Development &amp; Quality Engineering</strong>
+                  <span>Custom software, web &amp; mobile, SaaS engineering, test automation and security testing.</span>
+                </div>
+                ${extIcon}
+              </a>
+
+              <a href="${base}services/sap-enterprise-applications.html" class="mega-service-card">
+                <div class="mega-service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                    <polygon points="12,3 20,7.5 12,12 4,7.5" stroke="#F97316" stroke-width="1.75" stroke-linejoin="round"/>
+                    <path d="M4 12L12 16.5L20 12" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M4 16.5L12 21L20 16.5" stroke="#F97316" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="mega-service-text">
+                  <strong>SAP Solutions &amp; Enterprise Applications</strong>
+                  <span>SAP S/4HANA, BTP, Ariba, ERP migration, Dynamics 365, Oracle, Salesforce and AMS.</span>
+                </div>
+                ${extIcon}
+              </a>
+
+              <a href="${base}services/gcc-managed-services.html" class="mega-service-card">
+                <div class="mega-service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                    <circle cx="12" cy="12" r="8" stroke="#F97316" stroke-width="1.75"/>
+                    <ellipse cx="12" cy="12" rx="3.8" ry="8" stroke="#0C1735" stroke-width="1.5"/>
+                    <circle cx="12" cy="12" r="2" fill="#F97316"/>
+                  </svg>
+                </div>
+                <div class="mega-service-text">
+                  <strong>GCC &amp; Managed Services</strong>
+                  <span>Waydart Global Capability Centre setup support, dedicated teams and tech operations.</span>
+                </div>
+                ${extIcon}
+              </a>
+
+              <a href="${base}services/digital-presence-growth-management.html" class="mega-service-card">
+                <div class="mega-service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                    <rect x="4" y="14" width="3.5" height="6" rx="1" fill="#0C1735"/>
+                    <rect x="10.25" y="10.5" width="3.5" height="9.5" rx="1" fill="#F97316"/>
+                    <rect x="16.5" y="6.5" width="3.5" height="13.5" rx="1" fill="#F97316"/>
+                  </svg>
+                </div>
+                <div class="mega-service-text">
+                  <strong>Digital Presence &amp; Growth Management</strong>
+                  <span>Corporate websites, SEO, GEO, AEO, social media management and growth analytics.</span>
+                </div>
+                ${extIcon}
+              </a>
+            </div>
           </div>
 
-          <div class="mega-section-head mega-section-head--sub">
-            <span class="mega-section-title">Products</span>
-          </div>
-          <div class="pwc-links-grid">
-            <a href="${base}products/product-1.html" class="pwc-menu-link">Product 1 (Upcoming Release) ${extIcon}</a>
-            <a href="${base}products/product-2.html" class="pwc-menu-link">Product 2 (Upcoming Release) ${extIcon}</a>
-            <a href="${base}products.html" class="pwc-menu-link">Explore Digital Products ${extIcon}</a>
+          <div class="mega-products-panel">
+            <div class="mega-section-head">
+              <span class="mega-section-title mega-products-title"><span class="mega-title-bar"></span>Products</span>
+              <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+            </div>
+            <a href="${base}products/product-1.html" class="mega-product-card">
+              <div class="mega-product-head">
+                <strong>Product 1</strong>
+                <span class="mega-product-badge">Upcoming</span>
+              </div>
+              <p>Product overview and key capabilities will be added once finalised.</p>
+              <span class="mega-product-link">Explore Product &rarr;</span>
+            </a>
+            <a href="${base}products/product-2.html" class="mega-product-card">
+              <div class="mega-product-head">
+                <strong>Product 2</strong>
+                <span class="mega-product-badge">Upcoming</span>
+              </div>
+              <p>Product overview and key capabilities will be added once finalised.</p>
+              <span class="mega-product-link">Explore Product &rarr;</span>
+            </a>
+            <a href="${base}products.html" class="mega-products-footer">
+              <span>Explore All Products</span>
+              <span>&rarr;</span>
+            </a>
           </div>
         </div>
       </div>
@@ -95,8 +183,8 @@ document.addEventListener('DOMContentLoaded', () => {
             <a href="${base}who-we-are.html" class="pwc-menu-link">Company Profile &amp; Identity ${extIcon}</a>
             <a href="${base}industries.html" class="pwc-menu-link">Industries &amp; Use Cases ${extIcon}</a>
             <a href="${base}careers.html" class="pwc-menu-link">Careers at Waydart ${extIcon}</a>
-            <a href="${base}who-we-are.html" class="pwc-menu-link">Target Audience &amp; Partners ${extIcon}</a>
-            <a href="${base}who-we-are.html" class="pwc-menu-link">Global Delivery Focus (India, US, DE, FR, MEA) ${extIcon}</a>
+            <a href="${base}target-audience.html" class="pwc-menu-link">Target Audience &amp; Partners ${extIcon}</a>
+            <a href="${base}global-delivery.html" class="pwc-menu-link">Global Delivery Focus (India, US, DE, FR, MEA) ${extIcon}</a>
             <a href="${base}contact-us.html" class="pwc-menu-link">Contact Our Team ${extIcon}</a>
           </div>
         </div>
@@ -110,7 +198,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <div class="pwc-links-grid">
             <a href="${base}about-waydart.html" class="pwc-menu-link">Engineering Possibilities. Enabling Progress. ${extIcon}</a>
-            <a href="${base}about-waydart.html" class="pwc-menu-link">Vision, Mission &amp; Core Values ${extIcon}</a>
+            <a href="${base}vision-mission.html" class="pwc-menu-link">Vision, Mission &amp; Core Values ${extIcon}</a>
             <a href="${base}what-we-do.html" class="pwc-menu-link">Five Business Verticals Overview ${extIcon}</a>
             <a href="${base}products.html" class="pwc-menu-link">Digital Product Portfolio ${extIcon}</a>
             <a href="${base}services/gcc-managed-services.html" class="pwc-menu-link">Waydart Global Capability Centre ${extIcon}</a>
@@ -127,9 +215,9 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <div class="pwc-links-grid">
             <a href="${base}resources.html" class="pwc-menu-link">Ideas, Insights &amp; Perspectives ${extIcon}</a>
-            <a href="${base}resources.html" class="pwc-menu-link">Enterprise AI Adoption &amp; Agentic Workflows ${extIcon}</a>
-            <a href="${base}resources.html" class="pwc-menu-link">Modern Test Automation &amp; Release Confidence ${extIcon}</a>
-            <a href="${base}resources.html" class="pwc-menu-link">Search Visibility Across SEO, GEO &amp; AEO ${extIcon}</a>
+            <a href="${base}resources/enterprise-ai-adoption.html" class="pwc-menu-link">Enterprise AI Adoption &amp; Agentic Workflows ${extIcon}</a>
+            <a href="${base}resources/modern-test-automation.html" class="pwc-menu-link">Modern Test Automation &amp; Release Confidence ${extIcon}</a>
+            <a href="${base}resources/search-visibility-seo-geo-aeo.html" class="pwc-menu-link">Search Visibility Across SEO, GEO &amp; AEO ${extIcon}</a>
             <a href="${base}privacy-policy.html" class="pwc-menu-link">Privacy Policy ${extIcon}</a>
             <a href="${base}terms-of-use.html" class="pwc-menu-link">Terms of Use ${extIcon}</a>
           </div>
@@ -245,7 +333,8 @@ document.addEventListener('DOMContentLoaded', () => {
         <a href="${base}who-we-are.html">Company Profile &amp; Identity</a>
         <a href="${base}industries.html">Industries &amp; Use Cases</a>
         <a href="${base}careers.html">Careers at Waydart</a>
-        <a href="${base}contact-us.html">Contact Our Team</a>
+        <a href="${base}target-audience.html">Target Audience &amp; Partners</a>
+        <a href="${base}global-delivery.html">Global Delivery Focus</a>
       </div>
     </div>
 
@@ -255,7 +344,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </button>
       <div class="mobile-sub-list">
         <a href="${base}about-waydart.html">Engineering Possibilities. Enabling Progress.</a>
-        <a href="${base}about-waydart.html">Vision, Mission &amp; Core Values</a>
+        <a href="${base}vision-mission.html">Vision, Mission &amp; Core Values</a>
         <a href="${base}what-we-do.html">Five Business Verticals Overview</a>
         <a href="${base}products.html">Digital Product Portfolio</a>
         <a href="${base}services/gcc-managed-services.html">Waydart Global Capability Centre</a>
@@ -268,6 +357,9 @@ document.addEventListener('DOMContentLoaded', () => {
       </button>
       <div class="mobile-sub-list">
         <a href="${base}resources.html">Ideas, Insights &amp; Perspectives</a>
+        <a href="${base}resources/enterprise-ai-adoption.html">Enterprise AI Adoption &amp; Agentic Workflows</a>
+        <a href="${base}resources/modern-test-automation.html">Modern Test Automation &amp; Release Confidence</a>
+        <a href="${base}resources/search-visibility-seo-geo-aeo.html">Search Visibility Across SEO, GEO &amp; AEO</a>
         <a href="${base}privacy-policy.html">Privacy Policy</a>
         <a href="${base}terms-of-use.html">Terms of Use</a>
       </div>
@@ -351,6 +443,40 @@ document.addEventListener('DOMContentLoaded', () => {
       imageCards.forEach((c) => c.classList.add('in-view'));
     }
   }
+
+  // Smooth Slow-Running Technology Marquee (supports left & right directions across all browsers)
+  document.querySelectorAll('.tech-marquee-wrap').forEach((wrap) => {
+    const track = wrap.querySelector('.tech-marquee-track');
+    if (!track) return;
+    const isRight = wrap.dataset.marqueeDir === 'right';
+    let offset = null;
+    let paused = false;
+    const speed = 0.48; // Slow, calm px per frame
+
+    wrap.addEventListener('mouseenter', () => { paused = true; });
+    wrap.addEventListener('mouseleave', () => { paused = false; });
+    wrap.addEventListener('touchstart', () => { paused = true; }, { passive: true });
+    wrap.addEventListener('touchend', () => { paused = false; });
+
+    const step = () => {
+      const half = track.scrollWidth / 2;
+      if (half > 0) {
+        if (offset === null) offset = isRight ? half : 0;
+        if (!paused) {
+          if (isRight) {
+            offset -= speed;
+            if (offset <= 0) offset += half;
+          } else {
+            offset += speed;
+            if (offset >= half) offset -= half;
+          }
+          track.style.transform = `translate3d(-${offset}px, 0, 0)`;
+        }
+      }
+      requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  });
 
   // FAQ Accordions
   const faqButtons = document.querySelectorAll('.faq-question');
