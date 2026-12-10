@@ -53,38 +53,42 @@ document.addEventListener('DOMContentLoaded', () => {
       </nav>
 
       <div class="header-actions">
-        <a href="${base}contact-us.html" class="btn btn-blue btn-sm">Discuss Your Project</a>
+        <a href="${base}contact-us.html" class="btn btn-primary btn-pill btn-sm">Discuss Your Project &rarr;</a>
         <button class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">Menu</button>
       </div>
     </div>
 
     <div id="what-we-do-drawer" class="mega-drawer" role="region" aria-label="Waydart Navigation Menu">
       <div id="panel-what-we-do" class="pwc-mega-panel active">
-        <div class="container mega-drawer-grid">
-          <div>
-            <div class="mega-section-head">
-              <span class="mega-section-title">Enterprise Services &amp; Capabilities</span>
-              <a href="${base}what-we-do.html" class="mega-disciplines-pill">5 Business Verticals &rarr;</a>
-            </div>
+        <div class="container mega-drawer-grid mega-drawer-grid--whatwedo">
+          <div class="mega-whatwedo-intro">
+            <span class="mega-whatwedo-kicker"><span class="mega-kicker-dash"></span>WHAT WE DO</span>
+            <h3>End-to-End Technology Solutions for Business Growth</h3>
+            <p>We build, modernize and manage technology solutions that help enterprises innovate, scale and create lasting impact.</p>
+            <a href="${base}what-we-do.html" class="mega-explore-pill">Explore All Services &rarr;</a>
+          </div>
+
+          <div class="mega-whatwedo-services">
+            <button type="button" data-close-mega class="mega-close-btn mega-close-btn--corner" aria-label="Close menu">&times;</button>
             <div class="mega-services-list">
               <a href="${base}services/ai-engineering.html" class="mega-service-card">
                 <div class="mega-service-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
-                    <circle cx="12" cy="12" r="7.5" stroke="#F97316" stroke-width="1.75" stroke-dasharray="3 2.5"/>
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                    <circle cx="12" cy="12" r="7.5" stroke="#0C1735" stroke-width="1.6" stroke-dasharray="2.5 2.5"/>
                     <circle cx="12" cy="12" r="2.8" fill="#0C1735"/>
-                    <circle cx="12" cy="4.5" r="1.6" fill="#F97316"/>
+                    <circle cx="12" cy="4.5" r="1.5" fill="#F97316"/>
                   </svg>
                 </div>
                 <div class="mega-service-text">
                   <strong>AI Engineering &amp; Digital Transformation</strong>
                   <span>Generative AI, AI agents, agentic workflows, LLM applications and RAG solutions.</span>
                 </div>
-                ${extIcon}
+                <span class="mega-row-chevron" aria-hidden="true">&rsaquo;</span>
               </a>
 
               <a href="${base}services/software-development-quality-engineering.html" class="mega-service-card">
                 <div class="mega-service-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
                     <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#F97316" stroke-width="1.75"/>
                     <path d="M8.5 10L6 12L8.5 14" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
                     <path d="M15.5 10L18 12L15.5 14" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
@@ -94,81 +98,54 @@ document.addEventListener('DOMContentLoaded', () => {
                   <strong>Software Development &amp; Quality Engineering</strong>
                   <span>Custom software, web &amp; mobile, SaaS engineering, test automation and security testing.</span>
                 </div>
-                ${extIcon}
+                <span class="mega-row-chevron" aria-hidden="true">&rsaquo;</span>
               </a>
 
               <a href="${base}services/sap-enterprise-applications.html" class="mega-service-card">
                 <div class="mega-service-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
                     <polygon points="12,3 20,7.5 12,12 4,7.5" stroke="#F97316" stroke-width="1.75" stroke-linejoin="round"/>
                     <path d="M4 12L12 16.5L20 12" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M4 16.5L12 21L20 16.5" stroke="#F97316" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M4 16.5L12 21L20 16.5" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
                 </div>
                 <div class="mega-service-text">
                   <strong>SAP Solutions &amp; Enterprise Applications</strong>
                   <span>SAP S/4HANA, BTP, Ariba, ERP migration, Dynamics 365, Oracle, Salesforce and AMS.</span>
                 </div>
-                ${extIcon}
+                <span class="mega-row-chevron" aria-hidden="true">&rsaquo;</span>
               </a>
 
               <a href="${base}services/gcc-managed-services.html" class="mega-service-card">
                 <div class="mega-service-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
-                    <circle cx="12" cy="12" r="8" stroke="#F97316" stroke-width="1.75"/>
-                    <ellipse cx="12" cy="12" rx="3.8" ry="8" stroke="#0C1735" stroke-width="1.5"/>
-                    <circle cx="12" cy="12" r="2" fill="#F97316"/>
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                    <circle cx="12" cy="12" r="8" stroke="#0C1735" stroke-width="1.6"/>
+                    <ellipse cx="12" cy="12" rx="3.8" ry="8" stroke="#F97316" stroke-width="1.5"/>
+                    <circle cx="12" cy="12" r="2" fill="#0C1735"/>
                   </svg>
                 </div>
                 <div class="mega-service-text">
                   <strong>GCC &amp; Managed Services</strong>
                   <span>Waydart Global Capability Centre setup support, dedicated teams and tech operations.</span>
                 </div>
-                ${extIcon}
+                <span class="mega-row-chevron" aria-hidden="true">&rsaquo;</span>
               </a>
 
               <a href="${base}services/digital-presence-growth-management.html" class="mega-service-card">
                 <div class="mega-service-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
                     <rect x="4" y="14" width="3.5" height="6" rx="1" fill="#0C1735"/>
                     <rect x="10.25" y="10.5" width="3.5" height="9.5" rx="1" fill="#F97316"/>
-                    <rect x="16.5" y="6.5" width="3.5" height="13.5" rx="1" fill="#F97316"/>
+                    <rect x="16.5" y="6.5" width="3.5" height="13.5" rx="1" fill="#0C1735"/>
                   </svg>
                 </div>
                 <div class="mega-service-text">
                   <strong>Digital Presence &amp; Growth Management</strong>
                   <span>Corporate websites, SEO, GEO, AEO, social media management and growth analytics.</span>
                 </div>
-                ${extIcon}
+                <span class="mega-row-chevron" aria-hidden="true">&rsaquo;</span>
               </a>
             </div>
-          </div>
-
-          <div class="mega-products-panel">
-            <div class="mega-section-head">
-              <span class="mega-section-title mega-products-title"><span class="mega-title-bar"></span>Products</span>
-              <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
-            </div>
-            <a href="${base}products/product-1.html" class="mega-product-card">
-              <div class="mega-product-head">
-                <strong>Product 1</strong>
-                <span class="mega-product-badge">Upcoming</span>
-              </div>
-              <p>Product overview and key capabilities will be added once finalised.</p>
-              <span class="mega-product-link">Explore Product &rarr;</span>
-            </a>
-            <a href="${base}products/product-2.html" class="mega-product-card">
-              <div class="mega-product-head">
-                <strong>Product 2</strong>
-                <span class="mega-product-badge">Upcoming</span>
-              </div>
-              <p>Product overview and key capabilities will be added once finalised.</p>
-              <span class="mega-product-link">Explore Product &rarr;</span>
-            </a>
-            <a href="${base}products.html" class="mega-products-footer">
-              <span>Explore All Products</span>
-              <span>&rarr;</span>
-            </a>
           </div>
         </div>
       </div>
