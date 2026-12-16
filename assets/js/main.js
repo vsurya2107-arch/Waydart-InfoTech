@@ -60,90 +60,69 @@ document.addEventListener('DOMContentLoaded', () => {
 
     <div id="what-we-do-drawer" class="mega-drawer" role="region" aria-label="Waydart Navigation Menu">
       <div id="panel-what-we-do" class="pwc-mega-panel active">
-        <div class="container mega-drawer-grid mega-drawer-grid--whatwedo">
-          <div class="mega-whatwedo-intro">
-            <span class="mega-whatwedo-kicker"><span class="mega-kicker-dash"></span>WHAT WE DO</span>
+        <div class="container mint-mega-grid mint-mega-grid--3col">
+          <div class="mint-mega-intro">
+            <span class="mint-kicker">WHAT WE DO</span>
             <h3>End-to-End Technology Solutions for Business Growth</h3>
-            <p>We build, modernize and manage technology solutions that help enterprises innovate, scale and create lasting impact.</p>
-            <a href="${base}what-we-do.html" class="mega-explore-pill">Explore All Services &rarr;</a>
+            <p>We build, modernize and manage technology solutions across AI, Software Engineering, SAP, GCC and Digital Growth.</p>
+          </div>
+          <div class="mint-mega-box">
+            <span class="mint-box-label">Services</span>
+            <div class="mint-cards-stack">
+              <a href="${base}services/ai-engineering.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>AI Engineering &amp; Digital Transformation</strong>
+                  <span>Generative AI, AI agents, LLM apps &amp; RAG workflows</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}services/software-development-quality-engineering.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Software Development &amp; Quality Engineering</strong>
+                  <span>Web, mobile, SaaS platforms &amp; test automation</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}services/sap-enterprise-applications.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>SAP Solutions &amp; Enterprise Applications</strong>
+                  <span>SAP S/4HANA, BTP, Ariba, Dynamics 365 &amp; Oracle</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}services/gcc-managed-services.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>GCC &amp; Managed Services</strong>
+                  <span>Dedicated engineering teams &amp; Global Capability Centre</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}services/digital-presence-growth-management.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Digital Presence &amp; Growth Management</strong>
+                  <span>Corporate web, SEO, GEO, AEO &amp; growth analytics</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
           </div>
 
-          <div class="mega-whatwedo-services">
-            <button type="button" data-close-mega class="mega-close-btn mega-close-btn--corner" aria-label="Close menu">&times;</button>
-            <div class="mega-services-list">
-              <a href="${base}services/ai-engineering.html" class="mega-service-card">
-                <div class="mega-service-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
-                    <circle cx="12" cy="12" r="7.5" stroke="#0C1735" stroke-width="1.6" stroke-dasharray="2.5 2.5"/>
-                    <circle cx="12" cy="12" r="2.8" fill="#0C1735"/>
-                    <circle cx="12" cy="4.5" r="1.5" fill="#F97316"/>
-                  </svg>
+          <div class="mint-mega-box">
+            <span class="mint-box-label">Products</span>
+            <div class="mint-cards-stack">
+              <a href="${base}products/product-1.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>CounselCore</strong>
+                  <span>Private, in-house legal intelligence infrastructure that puts your firm in complete custody of its knowledge and AI.</span>
                 </div>
-                <div class="mega-service-text">
-                  <strong>AI Engineering &amp; Digital Transformation</strong>
-                  <span>Generative AI, AI agents, agentic workflows, LLM applications and RAG solutions.</span>
-                </div>
-                <span class="mega-row-chevron" aria-hidden="true">&rsaquo;</span>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
               </a>
-
-              <a href="${base}services/software-development-quality-engineering.html" class="mega-service-card">
-                <div class="mega-service-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
-                    <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#F97316" stroke-width="1.75"/>
-                    <path d="M8.5 10L6 12L8.5 14" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M15.5 10L18 12L15.5 14" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
+              <a href="${base}products/product-2.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>CounselCore Services</strong>
+                  <span>End-to-end deployment, DMS integration, custom legal workflow engineering, and ongoing assurance for legal teams.</span>
                 </div>
-                <div class="mega-service-text">
-                  <strong>Software Development &amp; Quality Engineering</strong>
-                  <span>Custom software, web &amp; mobile, SaaS engineering, test automation and security testing.</span>
-                </div>
-                <span class="mega-row-chevron" aria-hidden="true">&rsaquo;</span>
-              </a>
-
-              <a href="${base}services/sap-enterprise-applications.html" class="mega-service-card">
-                <div class="mega-service-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
-                    <polygon points="12,3 20,7.5 12,12 4,7.5" stroke="#F97316" stroke-width="1.75" stroke-linejoin="round"/>
-                    <path d="M4 12L12 16.5L20 12" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M4 16.5L12 21L20 16.5" stroke="#0C1735" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </div>
-                <div class="mega-service-text">
-                  <strong>SAP Solutions &amp; Enterprise Applications</strong>
-                  <span>SAP S/4HANA, BTP, Ariba, ERP migration, Dynamics 365, Oracle, Salesforce and AMS.</span>
-                </div>
-                <span class="mega-row-chevron" aria-hidden="true">&rsaquo;</span>
-              </a>
-
-              <a href="${base}services/gcc-managed-services.html" class="mega-service-card">
-                <div class="mega-service-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
-                    <circle cx="12" cy="12" r="8" stroke="#0C1735" stroke-width="1.6"/>
-                    <ellipse cx="12" cy="12" rx="3.8" ry="8" stroke="#F97316" stroke-width="1.5"/>
-                    <circle cx="12" cy="12" r="2" fill="#0C1735"/>
-                  </svg>
-                </div>
-                <div class="mega-service-text">
-                  <strong>GCC &amp; Managed Services</strong>
-                  <span>Waydart Global Capability Centre setup support, dedicated teams and tech operations.</span>
-                </div>
-                <span class="mega-row-chevron" aria-hidden="true">&rsaquo;</span>
-              </a>
-
-              <a href="${base}services/digital-presence-growth-management.html" class="mega-service-card">
-                <div class="mega-service-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
-                    <rect x="4" y="14" width="3.5" height="6" rx="1" fill="#0C1735"/>
-                    <rect x="10.25" y="10.5" width="3.5" height="9.5" rx="1" fill="#F97316"/>
-                    <rect x="16.5" y="6.5" width="3.5" height="13.5" rx="1" fill="#0C1735"/>
-                  </svg>
-                </div>
-                <div class="mega-service-text">
-                  <strong>Digital Presence &amp; Growth Management</strong>
-                  <span>Corporate websites, SEO, GEO, AEO, social media management and growth analytics.</span>
-                </div>
-                <span class="mega-row-chevron" aria-hidden="true">&rsaquo;</span>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </div>
@@ -151,52 +130,148 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
 
       <div id="panel-who-we-are" class="pwc-mega-panel">
-        <div class="container">
-          <div class="mega-section-head">
-            <span class="mega-section-title">Who We Are</span>
-            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+        <div class="container mint-mega-grid">
+          <div class="mint-mega-intro">
+            <span class="mint-kicker">WHO WE ARE</span>
+            <h3>Engineering Possibilities. Enabling Progress.</h3>
+            <p>Discover our company identity, industry expertise, career opportunities and global delivery across India, US, Germany, France and MEA.</p>
           </div>
-          <div class="pwc-links-grid">
-            <a href="${base}who-we-are.html" class="pwc-menu-link">Company Profile &amp; Identity ${extIcon}</a>
-            <a href="${base}industries.html" class="pwc-menu-link">Industries &amp; Use Cases ${extIcon}</a>
-            <a href="${base}careers.html" class="pwc-menu-link">Careers at Waydart ${extIcon}</a>
-            <a href="${base}target-audience.html" class="pwc-menu-link">Target Audience &amp; Partners ${extIcon}</a>
-            <a href="${base}global-delivery.html" class="pwc-menu-link">Global Delivery Focus (India, US, DE, FR, MEA) ${extIcon}</a>
-            <a href="${base}contact-us.html" class="pwc-menu-link">Contact Our Team ${extIcon}</a>
+          <div class="mint-mega-box">
+            <div class="mint-cards-grid">
+              <a href="${base}who-we-are.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Company Profile &amp; Identity</strong>
+                  <span>Waydart Infotech Solutions &amp; leadership story</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}industries.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Industries &amp; Use Cases</strong>
+                  <span>Enterprise transformation across key verticals</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}careers.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Careers at Waydart</strong>
+                  <span>Join our global digital engineering teams</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}target-audience.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Target Audience &amp; Partners</strong>
+                  <span>Enterprise, mid-market &amp; growth organisations</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}global-delivery.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Global Delivery Focus</strong>
+                  <span>India, US, Germany, France &amp; MEA presence</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
 
       <div id="panel-about" class="pwc-mega-panel">
-        <div class="container">
-          <div class="mega-section-head">
-            <span class="mega-section-title">About Waydart</span>
-            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+        <div class="container mint-mega-grid">
+          <div class="mint-mega-intro">
+            <span class="mint-kicker">WAYDART INFOTECH</span>
+            <h3>Built for Precision, Quality &amp; Lasting Impact</h3>
+            <p>Explore our vision, mission, four-stage delivery approach, digital products and dedicated engineering centres.</p>
           </div>
-          <div class="pwc-links-grid">
-            <a href="${base}about-waydart.html" class="pwc-menu-link">Engineering Possibilities. Enabling Progress. ${extIcon}</a>
-            <a href="${base}vision-mission.html" class="pwc-menu-link">Vision, Mission &amp; Core Values ${extIcon}</a>
-            <a href="${base}what-we-do.html" class="pwc-menu-link">Five Business Verticals Overview ${extIcon}</a>
-            <a href="${base}products.html" class="pwc-menu-link">Digital Product Portfolio ${extIcon}</a>
-            <a href="${base}services/gcc-managed-services.html" class="pwc-menu-link">Waydart Global Capability Centre ${extIcon}</a>
-            <a href="${base}contact-us.html" class="pwc-menu-link">Discuss Your Project ${extIcon}</a>
+          <div class="mint-mega-box">
+            <div class="mint-cards-grid">
+              <a href="${base}about-waydart.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>About Waydart</strong>
+                  <span>Engineering possibilities &amp; enabling progress</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}vision-mission.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Vision, Mission &amp; Core Values</strong>
+                  <span>Innovation, Quality, Integration &amp; Scalability</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}what-we-do.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Five Business Verticals</strong>
+                  <span>Complete overview of enterprise capabilities</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}products.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Digital Product Portfolio</strong>
+                  <span>CounselCore &amp; CounselCore Services</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}contact-us.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Discuss Your Project</strong>
+                  <span>Connect with our engineering &amp; advisory team</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
 
       <div id="panel-resources" class="pwc-mega-panel">
-        <div class="container">
-          <div class="mega-section-head">
-            <span class="mega-section-title">Resources &amp; Insights</span>
-            <button type="button" data-close-mega class="mega-close-btn" aria-label="Close menu">&times;</button>
+        <div class="container mint-mega-grid">
+          <div class="mint-mega-intro">
+            <span class="mint-kicker">RESOURCES &amp; INSIGHTS</span>
+            <h3>Ideas, Engineering Perspectives &amp; Guides</h3>
+            <p>Read our latest insights on enterprise AI adoption, automated quality engineering and search visibility.</p>
           </div>
-          <div class="pwc-links-grid">
-            <a href="${base}resources.html" class="pwc-menu-link">Ideas, Insights &amp; Perspectives ${extIcon}</a>
-            <a href="${base}resources/enterprise-ai-adoption.html" class="pwc-menu-link">Enterprise AI Adoption &amp; Agentic Workflows ${extIcon}</a>
-            <a href="${base}resources/modern-test-automation.html" class="pwc-menu-link">Modern Test Automation &amp; Release Confidence ${extIcon}</a>
-            <a href="${base}resources/search-visibility-seo-geo-aeo.html" class="pwc-menu-link">Search Visibility Across SEO, GEO &amp; AEO ${extIcon}</a>
-            <a href="${base}privacy-policy.html" class="pwc-menu-link">Privacy Policy ${extIcon}</a>
-            <a href="${base}terms-of-use.html" class="pwc-menu-link">Terms of Use ${extIcon}</a>
+          <div class="mint-mega-box">
+            <div class="mint-cards-grid">
+              <a href="${base}resources.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Ideas, Insights &amp; Perspectives</strong>
+                  <span>All technology briefings &amp; articles</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}resources/enterprise-ai-adoption.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Enterprise AI Adoption</strong>
+                  <span>Agentic workflows, RAG &amp; production AI</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}resources/modern-test-automation.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Modern Test Automation</strong>
+                  <span>Continuous quality &amp; release confidence</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}resources/search-visibility-seo-geo-aeo.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Search Visibility (SEO, GEO, AEO)</strong>
+                  <span>Organic growth across search &amp; AI engines</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="${base}privacy-policy.html" class="mint-card">
+                <div class="mint-card-text">
+                  <strong>Privacy &amp; Terms</strong>
+                  <span>Data protection &amp; governance policies</span>
+                </div>
+                <span class="mint-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -296,8 +371,8 @@ document.addEventListener('DOMContentLoaded', () => {
         <a href="${base}services/digital-presence-growth-management.html">Digital Presence &amp; Growth Management</a>
         <a href="${base}what-we-do.html">View All Business Verticals</a>
         <span class="mobile-sub-label">Products</span>
-        <a href="${base}products/product-1.html">Product 1 (Upcoming Release)</a>
-        <a href="${base}products/product-2.html">Product 2 (Upcoming Release)</a>
+        <a href="${base}products/product-1.html">CounselCore &mdash; Sovereign Legal AI</a>
+        <a href="${base}products/product-2.html">CounselCore Services &mdash; Implementation &amp; Ops</a>
         <a href="${base}products.html">Explore Digital Products</a>
       </div>
     </div>

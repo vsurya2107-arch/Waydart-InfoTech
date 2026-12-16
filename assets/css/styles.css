@@ -304,6 +304,7 @@ img, svg {
   font-family: var(--font-sans);
   height: 100%;
   white-space: nowrap;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .nav-link:hover,
@@ -321,7 +322,6 @@ img, svg {
 
 .nav-link.menu-open {
   background-color: var(--bg-light);
-  box-shadow: inset 1px 1px 0 var(--border), inset -1px 0 0 var(--border);
 }
 
 .pwc-mega-panel {
@@ -405,26 +405,26 @@ img, svg {
   transform: translate(1px, -1px);
 }
 
-/* Centered Floating Mega-Drawer (Balanced Width with Breathing Room) */
+/* Centered Floating Mega-Drawer (Space Left & Right, Waydart Navy + Orange Palette) */
 .mega-drawer {
   position: absolute;
   top: 100%;
   left: 50%;
-  width: min(920px, calc(100% - 64px));
+  width: min(1080px, calc(100% - 64px));
   background: #FFFFFF;
   border: 1px solid var(--border);
   border-top: 2px solid var(--navy);
   border-radius: 0 0 16px 16px;
   box-shadow: 0 24px 56px -12px rgba(12, 23, 53, 0.16);
-  padding: 30px 34px 34px;
+  padding: 32px 34px 36px;
   z-index: 999;
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transform: translate3d(-50%, -14px, 0);
-  transition: opacity 0.28s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.36s cubic-bezier(0.16, 1, 0.3, 1),
-              visibility 0.28s;
+  transform: translate3d(-50%, -12px, 0);
+  transition: opacity 0.26s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+              visibility 0.26s;
 }
 
 .mega-drawer.open {
@@ -437,6 +437,139 @@ img, svg {
 .mega-drawer .container {
   max-width: 100%;
   padding: 0;
+}
+
+.mint-mega-grid {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.mint-mega-grid--3col {
+  grid-template-columns: 0.78fr 1.15fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.mint-mega-grid--3col .mint-mega-intro {
+  align-self: center;
+}
+
+.mint-cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mint-mega-grid--3col .mint-card {
+  padding: 12px 15px;
+}
+
+.mint-kicker {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--orange);
+  margin-bottom: 12px;
+}
+
+.mint-mega-intro h3 {
+  font-size: 1.48rem;
+  font-weight: 800;
+  line-height: 1.26;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.mint-mega-intro p {
+  font-size: 0.91rem;
+  color: var(--text-body);
+  line-height: 1.62;
+  margin: 0;
+}
+
+.mint-mega-box {
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.mint-box-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--orange);
+  margin-bottom: 10px;
+}
+
+.mint-products-divider {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.mint-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.mint-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 15px 18px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mint-card:hover {
+  border-color: var(--orange);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px -8px rgba(249, 115, 22, 0.18);
+}
+
+.mint-card-text strong {
+  display: block;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.32;
+  margin-bottom: 4px;
+  transition: color 0.2s ease;
+}
+
+.mint-card:hover .mint-card-text strong {
+  color: var(--orange);
+}
+
+.mint-card-text span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.mint-arrow {
+  color: var(--orange);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.mint-card:hover .mint-arrow {
+  transform: translateX(3px);
 }
 
 .mega-drawer-grid {
