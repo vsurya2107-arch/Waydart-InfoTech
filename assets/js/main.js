@@ -484,4 +484,27 @@ document.addEventListener('DOMContentLoaded', () => {
       contactForm.reset();
     });
   }
+
+  // Mobile Horizontal Carousel Progress & Dots for 5 Services Strip
+  const vStrip = document.querySelector('.verticals-strip-5');
+  const vFill = document.getElementById('v-carousel-fill');
+  const vDots = document.querySelectorAll('.v-carousel-dot');
+  if (vStrip && vDots.length) {
+    const vCards = vStrip.querySelectorAll('.v-strip-card');
+    const syncCarouselUI = () => {
+      const maxScroll = Math.max(1, vStrip.scrollWidth - vStrip.clientWidth);
+      const ratio = Math.min(1, Math.max(0, vStrip.scrollLeft / maxScroll));
+      const idx = Math.min(vDots.length - 1, Math.round(ratio * (vDots.length - 1)));
+      if (vFill) vFill.style.width = `${((idx + 1) / vDots.length) * 100}%`;
+      vDots.forEach((d, i) => d.classList.toggle('active', i === idx));
+    };
+    vStrip.addEventListener('scroll', syncCarouselUI, { passive: true });
+    vDots.forEach((dot, idx) => {
+      dot.addEventListener('click', () => {
+        if (vCards[idx]) {
+          vStrip.scrollTo({ left: vCards[idx].offsetLeft - vStrip.offsetLeft, behavior: 'smooth' });
+        }
+      });
+    });
+  }
 });
