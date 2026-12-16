@@ -313,8 +313,7 @@ img, svg {
   font-weight: 600;
 }
 
-.nav-link.active,
-.nav-link.menu-open {
+.nav-link.active {
   border-bottom-color: var(--orange);
   color: var(--navy);
   font-weight: 600;
@@ -322,6 +321,8 @@ img, svg {
 
 .nav-link.menu-open {
   background-color: var(--bg-light);
+  color: var(--navy);
+  font-weight: 600;
 }
 
 .pwc-mega-panel {

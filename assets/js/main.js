@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const isServices = path.includes('/services/') || path.includes('what-we-do.html') || path.includes('products');
   const isWho = path.includes('who-we-are.html') || path.includes('industries.html') || path.includes('careers.html') || path.includes('target-audience.html') || path.includes('global-delivery.html');
   const isAbout = path.includes('about-waydart.html') || path.includes('vision-mission.html');
-  const isResources = path.includes('resources.html') || path.includes('/resources/');
+  const isResources = path.includes('resources.html') || path.includes('/resources/') || path.includes('privacy-policy.html') || path.includes('terms-of-use.html');
   const isContact = path.includes('contact-us.html');
 
   // Inject consistent PwC-style Multi-Tab Header & Mega-Drawer on every page
